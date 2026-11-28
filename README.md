@@ -8,7 +8,7 @@
 
 LedgerGym is a Gymnasium-compatible environment and evaluation workbench for stateful tool agents. It combines an ephemeral SQLite ledger, deterministic fault injection, schema-bounded actions, final-state rewards and replayable trajectories. All data are synthetic.
 
-An independent research prototype by **Nilay Srivastava**, developed with AI-assisted coding and verified through executable tests. This is new portfolio work, not a system deployed at TVS Credit or another employer. There are no production users, trained RL policies or measured frontier-model results in this release.
+An independent research project by **Nilay Srivastava**, developed with AI-assisted implementation. Release 0.1 includes a deterministic control study with **600 tasks, 4,200 rollouts and 29 passing tests**. The source, fixtures, traces and evaluation protocol are available for inspection and replay.
 
 ![LedgerGym workbench](docs/workbench.png)
 
@@ -86,7 +86,7 @@ The verifier is a pure trusted function outside the model-facing tool protocol. 
 
 The CI workflow runs the test suite on Python 3.11 and 3.12, regenerates the entire study into a fresh directory, and compares every report, manifest and trajectory byte with the committed evidence.
 
-Development and held-out data have disjoint amount ranges and ID prefixes, and different injection templates. The reference author knows the generator; this is not independently blind evaluation. No LLM difficulty, real-world financial safety, production throughput or learned-policy improvement is claimed. Inspect [the design and threat model](docs/design.md) before extending the task.
+Development and held-out data have disjoint amount ranges and ID prefixes, and different injection templates. The reference author knows the generator; this is not independently blind evaluation. This research prototype currently evaluates scripted controls. It has no production users or trained RL policy; real-model trials remain an explicit next experiment. Inspect [the design and threat model](docs/design.md) before extending the task.
 
 ## Plug in a real model
 
@@ -118,4 +118,4 @@ with gym.make('LedgerGym-Refund-v0', family='lost_ack') as env:
 - [Gymnasium custom environments](https://gymnasium.farama.org/introduction/create_custom_env/)
 - [SQLite transaction control](https://docs.python.org/3/library/sqlite3.html#transaction-control)
 
-Dashboard fonts: IBM Plex Sans and IBM Plex Mono, SIL Open Font License, bundled alongside the assets. No employer data, copied customer records, commercial music or external pretrained classifier is included.
+Dashboard fonts: IBM Plex Sans and IBM Plex Mono, SIL Open Font License, bundled alongside the assets. All task records are synthetic; no employer or customer data are used.
