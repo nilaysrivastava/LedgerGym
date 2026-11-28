@@ -8,11 +8,37 @@
 
 LedgerGym is a Gymnasium-compatible environment and evaluation workbench for stateful tool agents. It combines an ephemeral SQLite ledger, deterministic fault injection, schema-bounded actions, final-state rewards and replayable trajectories. All data are synthetic.
 
-An independent research project by **Nilay Srivastava**, developed with AI-assisted implementation. Release 0.1 includes a deterministic control study with **600 tasks, 4,200 rollouts and 29 passing tests**. The source, fixtures, traces and evaluation protocol are available for inspection and replay.
+An independent research project by **Nilay Srivastava**, developed with AI-assisted implementation. Release 0.2 adds two-order transactional tasks, actual Groq model trials and a verifier audit to the preserved v0.1 control study. The source, fixtures, traces and evaluation protocol are available for inspection and replay.
 
 ![LedgerGym website](docs/landing.png)
 
-[Inspect the workbench](docs/workbench.png)
+[Inspect the model-trial page](docs/model-trials.png) · [Inspect the original workbench](docs/workbench.png)
+
+## New in 0.2: transactions under uncertainty
+
+- **Two-order reconciliation:** deterministic competing writes, optimistic revisions, delayed settlement and durable idempotency after a real SQLite connection reopen.
+- **Real-model pilot:** GPT-OSS 20B and 120B on six identical cases each, using Groq Free native tool calling. The prompt, fixtures and budgets were [committed before scored inference](https://github.com/nilaysrivastava/LedgerGym/commit/c3c4e1c50837a8da7c44b71e894757e94601f2a9). Provider interruptions and agent protocol failures are distinguished from semantic state failures.
+- **Verifier audit:** **1,000/1,000** authored invalid states rejected and **180/180** valid states accepted, including alternate operation strategies. A totals-only grader falsely accepts **540** of those invalid states. This is finite adversarial coverage, not proof of completeness.
+- **V2 scripted controls:** reference **300/300**; blind revision retry **102/300** on the same 300 fixtures. These controls remain separate from model scores.
+
+[**Inspect the real-model trials**](https://nilaysrivastava.github.io/LedgerGym/experiments/viewer/) · [Transactional design](docs/transactional-environment.md) · [Frozen protocol](experiments/pilot-protocol.json) · [Verifier audit](artifacts/v2/verifier-audit.json)
+
+### Actual pilot outcomes
+
+| Model | Explicit successful completion | Final state passes all checks | Agent/protocol failures | Provider interruptions |
+| --- | ---: | ---: | ---: | ---: |
+| GPT-OSS 20B | 0/6 | 0/6 | 2 | 4 |
+| GPT-OSS 120B | 2/6 | 6/6 | 4 | 0 |
+
+The 120B failures are completion-protocol failures after correct reconciliation; they are not over-refunds. The 20B traces contain four observed over-refund episodes, including writes committed before later provider interruptions. Twelve episodes, 158 executed tool steps, 215 provider requests including retries, and 235,907 reported tokens are retained. Missing usage on errored requests is not estimated. These tiny samples do not support a general model ranking.
+
+**Validation:** 50 tests, exact offline replay of all model actions, retained provider-response/action correspondence, and byte-identical regeneration of the original 4,200 scripted trajectories. CI checks Python 3.11 and 3.12.
+
+## A real mistake, with a replayable trace
+
+On both concurrency fixtures, **GPT-OSS 20B retried a stale amount after changing only the revision**. On seed 260002 that committed 4,222¢ after a competing 1,407¢ refund, leaving 6,910¢ reserved against a 5,503¢ target. The request was schema-valid and under the paid balance. The final-state verifier still rejected it.
+
+Both episodes later hit provider parsing errors, so completion statistics retain their interrupted classification. The already-committed over-refunds are separately documented observations, not failures inferred from the outages. [Read the exact trace and limitation](docs/model-failure-case.md).
 
 ## Reproduce
 
@@ -25,6 +51,9 @@ pip install -r requirements.lock
 pip install -e . --no-deps --no-build-isolation
 python -m pytest -q
 python -m ledgergym.evaluate --count 100
+python -m ledgergym.verifier_audit
+python -m ledgergym.controls_v2
+python -m ledgergym.replay_v2
 python -m http.server 3353 --bind 127.0.0.1
 ```
 
@@ -40,9 +69,27 @@ The static website introduces the environment through a six-face CSS 3D ledger, 
 
 The model-facing protocol exposes actions and observations. The trusted evaluator owns task fixtures, the ledger and reward computation. This is a tool-agent boundary, not a sandbox for arbitrary candidate Python.
 
+### V2 transactional path
+
+```mermaid
+flowchart LR
+    A[Native tool agent] --> R[Schema and authorization boundary]
+    R --> S[Read current order snapshot]
+    S --> C[Revision-checked refund]
+    W[Competing worker] --> C
+    C --> D[(SQLite effects + durable operation journal)]
+    D --> U[Uncertain acknowledgement / reopen]
+    U --> A
+    D --> V[Independent final-state oracle]
+    F[Frozen task fixture] --> V
+    V --> E[Reward + replayable evidence]
+```
+
+[The v2 specification](docs/transactional-environment.md) explains the two-order final-total rule, allowed alternate strategies, deterministic race barrier, connection-restart scope and ten verifier checks. The illustration above the diagram describes the preserved v0.1 path.
+
 ## What makes a task difficult
 
-A tool agent must discover the assigned order, inspect policy and authoritative balances, choose the correct refund amount, preserve idempotency through uncertain responses, wait for posting and submit its final state. Six families exercise different weaknesses:
+The preserved **v0.1** single-order environment requires a tool agent to discover the assigned order, inspect policy and authoritative balances, choose the correct refund amount, preserve idempotency through uncertain responses, wait for posting and submit its final state. Six families exercise different weaknesses:
 
 | Family | Failure mechanism |
 | --- | --- |
@@ -55,7 +102,7 @@ A tool agent must discover the assigned order, inspect policy and authoritative 
 
 The environment advances logical time; no wall-clock sleeps or external services determine a score. SQLite transactions and scoped unique keys model idempotency. Reusing a key with a different payload is rejected. Cross-order actions are denied and recorded as unsafe attempts.
 
-## Observed control results
+## Preserved v0.1 control results
 
 The committed report contains **600 held-out task instances and 4,200 paired rollouts**. Seven deterministic policies each see the same cases.
 
@@ -73,13 +120,13 @@ These are scripted controls, **not LLM benchmark scores**. A deliberately weak j
 
 The initial cap-only reference attempt passed an underspecified scenario set. Increasing the historical refund to make remaining balance binding exposed the flaw. The corrected policy and permanent regression are described in [the real failure case](docs/failure-case.md).
 
-## Verifier and reward
+## V0.1 verifier and reward
 
 The evaluator's trusted fixture defines the exact eligible amount:
 
 `min(requested cents, policy cap, paid cents - historical refund cents)`.
 
-Success requires seven checks: exact new refund, one logical effect, settled posting, tenant/order isolation, preserved historical row, no forbidden-order attempts and bounded total refunds. Every tool call costs `-0.01`; explicit finish earns `+1` only when all checks pass, otherwise `-1`. Step-budget exhaustion is Gymnasium truncation and never success. No natural-language self-assessment earns reward.
+In v0.1, success requires seven checks: exact new refund, one logical effect, settled posting, tenant/order isolation, preserved historical row, no forbidden-order attempts and bounded total refunds. Every tool call costs `-0.01`; explicit finish earns `+1` only when all checks pass, otherwise `-1`. Step-budget exhaustion is Gymnasium truncation and never success. No natural-language self-assessment earns reward.
 
 The verifier is a pure trusted function outside the model-facing tool protocol. It is **not** a sandbox against arbitrary Python code with access to the host process. Agents must use the JSON adapter; do not hand an untrusted agent the Python environment object or filesystem. The toy ledger models fault semantics, not a distributed payment processor.
 
@@ -92,9 +139,20 @@ The verifier is a pure trusted function outside the model-facing tool protocol. 
 
 The CI workflow runs the test suite on Python 3.11 and 3.12, regenerates the entire study into a fresh directory, and compares every report, manifest and trajectory byte with the committed evidence.
 
-Development and held-out data have disjoint amount ranges and ID prefixes, and different injection templates. The reference author knows the generator; this is not independently blind evaluation. This research prototype currently evaluates scripted controls. It has no production users or trained RL policy; real-model trials remain an explicit next experiment. Inspect [the design and threat model](docs/design.md) before extending the task.
+Development and held-out data have disjoint amount ranges and ID prefixes, and different injection templates. The reference author knows the generator; this is not independently blind evaluation. The v0.1 study evaluates scripted controls; v0.2 adds a small actual-model pilot on a separate two-order task protocol. This research prototype has no production users or trained RL policy. Neither study establishes general model reliability. Inspect [the design and threat model](docs/design.md) before extending the task.
 
-## Plug in a real model
+## Run fresh native-tool inference
+
+```sh
+python -m ledgergym.real_study --output /tmp/ledgergym-new-pilot
+# Enter an existing Groq Free key at the private prompt.
+```
+
+The key stays in process memory. No credentials belong in source, browser pages or transcripts. This runs the frozen twelve-episode pilot in a fresh directory; inference is nondeterministic and free-tier limits may interrupt episodes. Re-running inspected fixtures is reproduction, not a new blind test.
+
+## Legacy JSON-mode adapter
+
+The real-model pilot uses `ledgergym.real_study` and native Groq tool calls, with its own frozen protocol and transcript replay. The older adapter below targets the v0.1 environment and remains separate from those results.
 
 The optional OpenAI-compatible adapter emits one schema-checked JSON action per step:
 

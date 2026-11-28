@@ -1,4 +1,6 @@
-# Design, evaluator boundary and extension plan
+# Design and evaluator boundary
+
+Release 0.2 adds the [transactional environment](transactional-environment.md), a [frozen real-model pilot](../experiments/README.md), and final-state mutation and alternate-strategy acceptance audits. The sections below document the preserved v0.1 single-order environment. Its historical control artifacts remain unchanged.
 
 ## Observation / action / transition
 
@@ -14,9 +16,11 @@ The pure verifier consumes trusted fixture plus actual rows and recorded unsafe 
 
 ## What the evidence establishes
 
-The test suite establishes the specified simulator behavior and catches the included regressions. The paired deterministic controls show that the chosen fault families distinguish concrete strategies. Seed replay and manifest hashes support reproduction. A 100% scripted-reference result establishes solvability by that policy, not task difficulty for a capable LLM. The model adapter is optional and currently has no live-provider results. Held-out cases are a known-generator stress split, not a secret test set inaccessible to the author.
+The test suite establishes the specified simulator behavior and catches the included regressions. The paired deterministic controls show that the chosen fault families distinguish concrete strategies. Seed replay and manifest hashes support reproduction. A 100% scripted-reference result establishes solvability by that policy, not task difficulty for a capable LLM. The legacy JSON-mode adapter is optional and has no live-provider results; v0.2 uses a separate native-tool runner for the Groq pilot. Held-out cases are a known-generator stress split, not a secret test set inaccessible to the author.
 
-## Meaningful next experiments
+## Original extension plan (v0.1)
+
+Items 1 and 3 now have initial implementations in v0.2; the pilot remains small and is not a broad model comparison.
 
 1. Freeze a fresh evaluation manifest before model trials, keep a separate development split, record provider/model revision, prompt, tool schema, latency, tokens, retries and API failures.
 2. Evaluate multiple real models on paired cases, report per-family success and confidence intervals, and use several stochastic rollouts where relevant. Do not invent pass@k from one run.

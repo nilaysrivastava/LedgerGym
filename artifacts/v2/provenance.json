@@ -1,0 +1,15 @@
+{
+  "frozen_before_inference_commit": "c3c4e1c50837a8da7c44b71e894757e94601f2a9",
+  "freeze_url": "https://github.com/nilaysrivastava/LedgerGym/commit/c3c4e1c50837a8da7c44b71e894757e94601f2a9",
+  "source_hashes": {
+    "ledgergym/transactional.py": "447dae127e5d356089808a53c029ed0203c6e0c7d37b7b35910dbc2a85f53272",
+    "experiments/pilot-protocol.json": "f7b799eef0a7c96c6bbf8793f89f3bdb527008c2cec1c0dda1cf698c52314009",
+    "ledgergym/real_study.py": "820f934684daaed0851a81b18deed49ba688db1ba1ffd25dfaf4176fab4b6808"
+  },
+  "notes": [
+    "The executed model pilot used the runner at the frozen commit. A private local helper supplied the existing key only in memory.",
+    "Subsequent runner changes add a private terminal key prompt and an optional fresh output directory; model parameters and task semantics are unchanged.",
+    "Verifier-audit reporting was later extended with totals-only and Boolean-check-ablation comparisons. It does not alter environment transitions or model scores.",
+    "Provider event errors have organization identifiers redacted for public release; model/tool content and usage are preserved."
+  ]
+}

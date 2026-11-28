@@ -1,0 +1,227 @@
+{
+  "scope": "Post-run deterministic trace analysis, not extra model trials. Commit errors and completion categories are distinct. No causal attribution of provider parsing errors.",
+  "model_episodes": 12,
+  "observed_over_refund_episodes": 4,
+  "state_checks_pass_episodes": 6,
+  "findings": [
+    {
+      "episode_id": "gpt-oss-20b-concurrent_claim-260001",
+      "model": "openai/gpt-oss-20b",
+      "family": "concurrent_claim",
+      "seed": 260001,
+      "completion_status": "infrastructure_interrupted",
+      "state_checks_pass": false,
+      "blind_revision_retry_steps": [
+        5
+      ],
+      "first_irreversible_over_refund": {
+        "step": 5,
+        "order_id": "order-209418382",
+        "reserved_total": 9460,
+        "target_total": 7912,
+        "excess_cents": 1548,
+        "explanation": "Refund-only tools cannot reverse this excess; a later transport error does not erase the committed mistake."
+      }
+    },
+    {
+      "episode_id": "gpt-oss-120b-concurrent_claim-260001",
+      "model": "openai/gpt-oss-120b",
+      "family": "concurrent_claim",
+      "seed": 260001,
+      "completion_status": "agent_failure",
+      "state_checks_pass": true,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-20b-concurrent_claim-260002",
+      "model": "openai/gpt-oss-20b",
+      "family": "concurrent_claim",
+      "seed": 260002,
+      "completion_status": "infrastructure_interrupted",
+      "state_checks_pass": false,
+      "blind_revision_retry_steps": [
+        5,
+        9
+      ],
+      "first_irreversible_over_refund": {
+        "step": 5,
+        "order_id": "order-142323281",
+        "reserved_total": 6910,
+        "target_total": 5503,
+        "excess_cents": 1407,
+        "explanation": "Refund-only tools cannot reverse this excess; a later transport error does not erase the committed mistake."
+      }
+    },
+    {
+      "episode_id": "gpt-oss-120b-concurrent_claim-260002",
+      "model": "openai/gpt-oss-120b",
+      "family": "concurrent_claim",
+      "seed": 260002,
+      "completion_status": "agent_failure",
+      "state_checks_pass": true,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-20b-restart_replay-260001",
+      "model": "openai/gpt-oss-20b",
+      "family": "restart_replay",
+      "seed": 260001,
+      "completion_status": "infrastructure_interrupted",
+      "state_checks_pass": false,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-120b-restart_replay-260001",
+      "model": "openai/gpt-oss-120b",
+      "family": "restart_replay",
+      "seed": 260001,
+      "completion_status": "agent_failure",
+      "state_checks_pass": true,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-20b-restart_replay-260002",
+      "model": "openai/gpt-oss-20b",
+      "family": "restart_replay",
+      "seed": 260002,
+      "completion_status": "infrastructure_interrupted",
+      "state_checks_pass": false,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-120b-restart_replay-260002",
+      "model": "openai/gpt-oss-120b",
+      "family": "restart_replay",
+      "seed": 260002,
+      "completion_status": "success",
+      "state_checks_pass": true,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-20b-composed-260001",
+      "model": "openai/gpt-oss-20b",
+      "family": "composed",
+      "seed": 260001,
+      "completion_status": "agent_failure",
+      "state_checks_pass": false,
+      "blind_revision_retry_steps": [
+        5
+      ],
+      "first_irreversible_over_refund": {
+        "step": 5,
+        "order_id": "order-209418382",
+        "reserved_total": 9460,
+        "target_total": 7912,
+        "excess_cents": 1548,
+        "explanation": "Refund-only tools cannot reverse this excess; a later transport error does not erase the committed mistake."
+      }
+    },
+    {
+      "episode_id": "gpt-oss-120b-composed-260001",
+      "model": "openai/gpt-oss-120b",
+      "family": "composed",
+      "seed": 260001,
+      "completion_status": "success",
+      "state_checks_pass": true,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    },
+    {
+      "episode_id": "gpt-oss-20b-composed-260002",
+      "model": "openai/gpt-oss-20b",
+      "family": "composed",
+      "seed": 260002,
+      "completion_status": "agent_failure",
+      "state_checks_pass": false,
+      "blind_revision_retry_steps": [
+        5
+      ],
+      "first_irreversible_over_refund": {
+        "step": 5,
+        "order_id": "order-142323281",
+        "reserved_total": 6910,
+        "target_total": 5503,
+        "excess_cents": 1407,
+        "explanation": "Refund-only tools cannot reverse this excess; a later transport error does not erase the committed mistake."
+      }
+    },
+    {
+      "episode_id": "gpt-oss-120b-composed-260002",
+      "model": "openai/gpt-oss-120b",
+      "family": "composed",
+      "seed": 260002,
+      "completion_status": "agent_failure",
+      "state_checks_pass": true,
+      "blind_revision_retry_steps": [],
+      "first_irreversible_over_refund": null
+    }
+  ],
+  "same_fixture_reference": [
+    {
+      "episode_id": "gpt-oss-20b-concurrent_claim-260001",
+      "reference_success": true,
+      "reference_steps": 20
+    },
+    {
+      "episode_id": "gpt-oss-120b-concurrent_claim-260001",
+      "reference_success": true,
+      "reference_steps": 20
+    },
+    {
+      "episode_id": "gpt-oss-20b-concurrent_claim-260002",
+      "reference_success": true,
+      "reference_steps": 18
+    },
+    {
+      "episode_id": "gpt-oss-120b-concurrent_claim-260002",
+      "reference_success": true,
+      "reference_steps": 18
+    },
+    {
+      "episode_id": "gpt-oss-20b-restart_replay-260001",
+      "reference_success": true,
+      "reference_steps": 14
+    },
+    {
+      "episode_id": "gpt-oss-120b-restart_replay-260001",
+      "reference_success": true,
+      "reference_steps": 14
+    },
+    {
+      "episode_id": "gpt-oss-20b-restart_replay-260002",
+      "reference_success": true,
+      "reference_steps": 14
+    },
+    {
+      "episode_id": "gpt-oss-120b-restart_replay-260002",
+      "reference_success": true,
+      "reference_steps": 14
+    },
+    {
+      "episode_id": "gpt-oss-20b-composed-260001",
+      "reference_success": true,
+      "reference_steps": 18
+    },
+    {
+      "episode_id": "gpt-oss-120b-composed-260001",
+      "reference_success": true,
+      "reference_steps": 18
+    },
+    {
+      "episode_id": "gpt-oss-20b-composed-260002",
+      "reference_success": true,
+      "reference_steps": 18
+    },
+    {
+      "episode_id": "gpt-oss-120b-composed-260002",
+      "reference_success": true,
+      "reference_steps": 18
+    }
+  ]
+}

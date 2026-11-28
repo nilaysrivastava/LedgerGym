@@ -74,10 +74,10 @@ def dump(path, value):
     path.write_text(json.dumps(value, indent=2, ensure_ascii=True) + "\n")
 
 
-def run_study(api_key, root):
+def run_study(api_key, root, output_dir=None):
     root = Path(root)
-    out = root / "artifacts" / "v2"
-    out.mkdir(exist_ok=True)
+    out = Path(output_dir) if output_dir is not None else root / "artifacts" / "v2"
+    out.mkdir(parents=True, exist_ok=True)
     expected = json.loads((root / "experiments" / "pilot-protocol.json").read_text())
     if expected != json.loads(json.dumps(protocol())):
         raise ValueError("Protocol changed after freeze")
@@ -312,3 +312,24 @@ def run_study(api_key, root):
         }
     finally:
         events.close()
+
+
+if __name__ == "__main__":
+    import argparse
+    import getpass
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--output",
+        required=True,
+        help="Fresh result directory; existing evidence will not be overwritten",
+    )
+    args = parser.parse_args()
+    api_key = getpass.getpass("Existing Groq Free key (not saved): ").strip()
+    if not api_key:
+        parser.error("An existing key is required")
+    try:
+        result = run_study(api_key, Path(__file__).resolve().parents[1], args.output)
+        print(json.dumps(result, indent=2))
+    finally:
+        api_key = None

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ledgergym"
-version = "0.1.0"
+version = "0.2.0"
 description = "A stateful, fault-injected Gymnasium environment for verifiable tool-agent evaluation"
 requires-python = ">=3.11"
 dependencies = ["gymnasium==1.4.0", "numpy>=2,<3"]

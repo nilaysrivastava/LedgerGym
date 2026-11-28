@@ -130,3 +130,7 @@ def test_v2_negative_states_and_alternate_valid_strategies():
     report = run_audit()
     assert report["rejected"] == report["negative_states"]
     assert report["accepted"] == report["valid_states"]
+    assert report["totals_only_false_accepts"] > 0
+    assert (
+        report["single_check_ablation_false_accepts"]["durable_operation_lineage"] > 0
+    )

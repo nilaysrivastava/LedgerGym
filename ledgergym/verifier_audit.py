@@ -54,6 +54,8 @@ def negative_states(env):
 
 def run_audit(output=None):
     negatives, positives = [], []
+    ablations = {}
+    totals_only_accepts = 0
     for family in FAMILIES_V2:
         for seed in range(7100, 7120):
             with_env = TransactionalEnv(family)
@@ -72,6 +74,19 @@ def run_audit(output=None):
                     v = verify_v2(
                         with_env.fixture, rows, journal, unsafe, with_env.peer_triggered
                     )
+                    totals_only_accepts += bool(
+                        v["checks"].get("exact_posted_totals", False)
+                    )
+                    for omitted in v["checks"]:
+                        if omitted == "record_schema":
+                            continue
+                        ablations.setdefault(omitted, 0)
+                        if all(
+                            passed
+                            for check, passed in v["checks"].items()
+                            if check != omitted
+                        ):
+                            ablations[omitted] += 1
                     negatives.append(
                         {
                             "family": family,
@@ -127,6 +142,9 @@ def run_audit(output=None):
         "rejected": sum(x["rejected"] for x in negatives),
         "valid_states": len(positives),
         "accepted": sum(x["accepted"] for x in positives),
+        "totals_only_false_accepts": totals_only_accepts,
+        "single_check_ablation_false_accepts": ablations,
+        "ablation_scope": "Omit one Boolean check from the final conjunction on schema-valid states in this finite corpus. Malformed records are excluded from ablation because their verifier short-circuits. Zero means redundant or unexercised here, not unnecessary in general.",
         "mutations": negatives,
         "valid_strategies": positives,
     }

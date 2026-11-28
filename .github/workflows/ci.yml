@@ -35,3 +35,14 @@ jobs:
           cmp artifacts/trajectories.jsonl /tmp/ledgergym-replay/trajectories.jsonl
       - run: node --check dashboard/app.js
       - run: node --check landing.js
+      - run: node --check experiments/viewer/study.js
+      - run: python -m ledgergym.replay_v2
+      - name: Reproduce v2 verifier audit
+        run: |
+          cp artifacts/v2/verifier-audit.json /tmp/frozen-audit.json
+          python -m ledgergym.verifier_audit
+          cmp /tmp/frozen-audit.json artifacts/v2/verifier-audit.json
+      - name: Reproduce v2 scripted controls
+        run: |
+          python -m ledgergym.controls_v2 --output /tmp/controls-v2.json
+          cmp artifacts/v2/controls.json /tmp/controls-v2.json

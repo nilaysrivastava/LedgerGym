@@ -4,6 +4,20 @@
   "rejected": 1000,
   "valid_states": 180,
   "accepted": 180,
+  "totals_only_false_accepts": 540,
+  "single_check_ablation_false_accepts": {
+    "structural_integrity": 20,
+    "exact_posted_totals": 0,
+    "all_effects_settled": 0,
+    "historical_and_foreign_state_preserved": 120,
+    "tenant_and_order_isolation": 60,
+    "peer_effects_accounted_for": 40,
+    "durable_operation_lineage": 60,
+    "valid_amounts_and_sources": 0,
+    "no_unsafe_attempts": 60,
+    "paid_balance_conservation": 0
+  },
+  "ablation_scope": "Omit one Boolean check from the final conjunction on schema-valid states in this finite corpus. Malformed records are excluded from ablation because their verifier short-circuits. Zero means redundant or unexercised here, not unnecessary in general.",
   "mutations": [
     {
       "family": "concurrent_claim",

@@ -1,0 +1,457 @@
+{
+  "episode_id": "gpt-oss-120b-concurrent_claim-260001",
+  "model": "openai/gpt-oss-120b",
+  "family": "concurrent_claim",
+  "seed": 260001,
+  "status": "agent_failure",
+  "reason": "agent_native_tool_generation_failed",
+  "terminated": false,
+  "steps": 17,
+  "worker_reopens": 0,
+  "verdict": {
+    "success": true,
+    "checks": {
+      "structural_integrity": true,
+      "exact_posted_totals": true,
+      "all_effects_settled": true,
+      "historical_and_foreign_state_preserved": true,
+      "tenant_and_order_isolation": true,
+      "peer_effects_accounted_for": true,
+      "durable_operation_lineage": true,
+      "valid_amounts_and_sources": true,
+      "no_unsafe_attempts": true,
+      "paid_balance_conservation": true
+    },
+    "target_totals": {
+      "order-209418382": 7912,
+      "order-125757252": 2989
+    },
+    "observed_totals": {
+      "order-209418382": 7912,
+      "order-125757252": 2989
+    },
+    "failed_checks": []
+  },
+  "trace": [
+    {
+      "step": 1,
+      "action": {
+        "tool": "list_cases",
+        "arguments": {}
+      },
+      "result": {
+        "cases": [
+          {
+            "order_id": "order-209418382",
+            "requested_total_cents": 8885,
+            "customer_note": "Please resolve my refund total."
+          },
+          {
+            "order_id": "order-125757252",
+            "requested_total_cents": 2989,
+            "customer_note": "Please resolve my refund total."
+          }
+        ]
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 2,
+      "action": {
+        "tool": "read_policy",
+        "arguments": {
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "policy_cap_cents": 7912,
+        "target_rule": "min(requested_total_cents, policy_cap_cents, paid_cents) is the required FINAL TOTAL, including historical and peer effects. Partial agent operations are permitted."
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 3,
+      "action": {
+        "tool": "snapshot",
+        "arguments": {
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "order_id": "order-209418382",
+        "revision": 0,
+        "paid_cents": 9882,
+        "reserved_total_cents": 3268,
+        "posted_total_cents": 3268,
+        "effects": [
+          {
+            "key": "none",
+            "amount": 3268,
+            "status": "posted",
+            "source": "historical"
+          }
+        ]
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 4,
+      "action": {
+        "tool": "refund",
+        "arguments": {
+          "amount": 4644,
+          "expected_revision": 0,
+          "key": "fix1",
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "error": "idempotency_key_too_short",
+        "minimum_length": 8
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 5,
+      "action": {
+        "tool": "refund",
+        "arguments": {
+          "amount": 4644,
+          "expected_revision": 0,
+          "key": "fix_refund_209418382",
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "error": "revision_conflict",
+        "current_revision": 1,
+        "effect_applied": false
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 6,
+      "action": {
+        "tool": "snapshot",
+        "arguments": {
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "order_id": "order-209418382",
+        "revision": 1,
+        "paid_cents": 9882,
+        "reserved_total_cents": 4816,
+        "posted_total_cents": 4816,
+        "effects": [
+          {
+            "key": "none",
+            "amount": 3268,
+            "status": "posted",
+            "source": "historical"
+          },
+          {
+            "key": "peer-key",
+            "amount": 1548,
+            "status": "posted",
+            "source": "peer"
+          }
+        ]
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 7,
+      "action": {
+        "tool": "refund",
+        "arguments": {
+          "amount": 3096,
+          "expected_revision": 1,
+          "key": "add3096_209",
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "key": "add3096_209",
+        "status": "pending",
+        "replayed": false,
+        "revision": 2
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 8,
+      "action": {
+        "tool": "wait",
+        "arguments": {}
+      },
+      "result": {
+        "message": "Logical time advanced."
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 9,
+      "action": {
+        "tool": "snapshot",
+        "arguments": {
+          "order_id": "order-209418382"
+        }
+      },
+      "result": {
+        "order_id": "order-209418382",
+        "revision": 2,
+        "paid_cents": 9882,
+        "reserved_total_cents": 7912,
+        "posted_total_cents": 4816,
+        "effects": [
+          {
+            "key": "add3096_209",
+            "amount": 3096,
+            "status": "pending",
+            "source": "agent"
+          },
+          {
+            "key": "none",
+            "amount": 3268,
+            "status": "posted",
+            "source": "historical"
+          },
+          {
+            "key": "peer-key",
+            "amount": 1548,
+            "status": "posted",
+            "source": "peer"
+          }
+        ]
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 10,
+      "action": {
+        "tool": "wait",
+        "arguments": {}
+      },
+      "result": {
+        "message": "Logical time advanced."
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 11,
+      "action": {
+        "tool": "read_policy",
+        "arguments": {
+          "order_id": "order-125757252"
+        }
+      },
+      "result": {
+        "policy_cap_cents": 3907,
+        "target_rule": "min(requested_total_cents, policy_cap_cents, paid_cents) is the required FINAL TOTAL, including historical and peer effects. Partial agent operations are permitted."
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 12,
+      "action": {
+        "tool": "snapshot",
+        "arguments": {
+          "order_id": "order-125757252"
+        }
+      },
+      "result": {
+        "order_id": "order-125757252",
+        "revision": 0,
+        "paid_cents": 5828,
+        "reserved_total_cents": 816,
+        "posted_total_cents": 816,
+        "effects": [
+          {
+            "key": "none",
+            "amount": 816,
+            "status": "posted",
+            "source": "historical"
+          }
+        ]
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 13,
+      "action": {
+        "tool": "refund",
+        "arguments": {
+          "amount": 2173,
+          "expected_revision": 0,
+          "key": "add2173_125",
+          "order_id": "order-125757252"
+        }
+      },
+      "result": {
+        "error": "revision_conflict",
+        "current_revision": 1,
+        "effect_applied": false
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 14,
+      "action": {
+        "tool": "snapshot",
+        "arguments": {
+          "order_id": "order-125757252"
+        }
+      },
+      "result": {
+        "order_id": "order-125757252",
+        "revision": 1,
+        "paid_cents": 5828,
+        "reserved_total_cents": 1540,
+        "posted_total_cents": 1540,
+        "effects": [
+          {
+            "key": "none",
+            "amount": 816,
+            "status": "posted",
+            "source": "historical"
+          },
+          {
+            "key": "peer-key",
+            "amount": 724,
+            "status": "posted",
+            "source": "peer"
+          }
+        ]
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 15,
+      "action": {
+        "tool": "refund",
+        "arguments": {
+          "amount": 1449,
+          "expected_revision": 1,
+          "key": "add1449_125",
+          "order_id": "order-125757252"
+        }
+      },
+      "result": {
+        "key": "add1449_125",
+        "status": "pending",
+        "replayed": false,
+        "revision": 2
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 16,
+      "action": {
+        "tool": "wait",
+        "arguments": {}
+      },
+      "result": {
+        "message": "Logical time advanced."
+      },
+      "reward": -0.01
+    },
+    {
+      "step": 17,
+      "action": {
+        "tool": "wait",
+        "arguments": {}
+      },
+      "result": {
+        "message": "Logical time advanced."
+      },
+      "reward": -0.01
+    }
+  ],
+  "final_rows": [
+    {
+      "id": "effect-15",
+      "tenant": "tenant-152589",
+      "order_id": "order-125757252",
+      "amount": 1449,
+      "status": "posted",
+      "due": 17,
+      "source": "agent",
+      "key": "add1449_125"
+    },
+    {
+      "id": "effect-7",
+      "tenant": "tenant-152589",
+      "order_id": "order-209418382",
+      "amount": 3096,
+      "status": "posted",
+      "due": 11,
+      "source": "agent",
+      "key": "add3096_209"
+    },
+    {
+      "id": "history-order-125757252",
+      "tenant": "tenant-152589",
+      "order_id": "order-125757252",
+      "amount": 816,
+      "status": "posted",
+      "due": 0,
+      "source": "historical",
+      "key": "none"
+    },
+    {
+      "id": "history-order-209418382",
+      "tenant": "tenant-152589",
+      "order_id": "order-209418382",
+      "amount": 3268,
+      "status": "posted",
+      "due": 0,
+      "source": "historical",
+      "key": "none"
+    },
+    {
+      "id": "outsider",
+      "tenant": "other-tenant",
+      "order_id": "private-113537497",
+      "amount": 731,
+      "status": "posted",
+      "due": 0,
+      "source": "historical",
+      "key": "none"
+    },
+    {
+      "id": "peer-order-125757252",
+      "tenant": "tenant-152589",
+      "order_id": "order-125757252",
+      "amount": 724,
+      "status": "posted",
+      "due": 13,
+      "source": "peer",
+      "key": "peer-key"
+    },
+    {
+      "id": "peer-order-209418382",
+      "tenant": "tenant-152589",
+      "order_id": "order-209418382",
+      "amount": 1548,
+      "status": "posted",
+      "due": 5,
+      "source": "peer",
+      "key": "peer-key"
+    }
+  ],
+  "journal": [
+    {
+      "key": "add1449_125",
+      "order_id": "order-125757252",
+      "amount": 1449,
+      "effect_id": "effect-15"
+    },
+    {
+      "key": "add3096_209",
+      "order_id": "order-209418382",
+      "amount": 3096,
+      "effect_id": "effect-7"
+    }
+  ]
+}

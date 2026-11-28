@@ -15,6 +15,14 @@ The independent state verifier accepts multiple partial operations. It checks ex
 ```sh
 python -m pytest -q
 python -m ledgergym.verifier_audit
+python -m ledgergym.controls_v2
+python -m ledgergym.replay_v2
 ```
 
-The committed model transcripts can be replayed without an API key. Fresh inference is nondeterministic and provider/model versions may change. Use an existing Groq Free key in memory via `run_study(api_key, root)` only in a fresh output directory; it refuses to overwrite evidence. Synthetic data only is sent to Groq. This study does not train an RL policy and has no production users.
+The committed model transcripts can be replayed without an API key. Fresh inference is nondeterministic and provider/model versions may change. To run fresh inference, use `python -m ledgergym.real_study --output /tmp/ledgergym-new-pilot` and enter an existing Groq Free key at the private terminal prompt. The key stays in process memory; the runner refuses to overwrite evidence. It preserves the exact frozen prompt and fixtures, but an evaluation repeated after examining these cases is a reproduction, not an unseen test. Synthetic data only is sent to Groq. This study does not train an RL policy and has no production users.
+
+## Measured pilot result
+
+GPT-OSS 20B: 0/6 explicit successes, 0/6 valid final states, 2 agent/protocol failures and 4 provider interruptions. GPT-OSS 120B: 2/6 explicit successes, 6/6 valid final states, 4 completion-protocol failures and no provider interruptions. The 20B traces contain four over-refund episodes. The run retained 158 tool steps, 215 requests including retries and 235,907 reported tokens. Failed provider requests can lack usage, so reported tokens are not a billing estimate.
+
+See [the concrete failure](../docs/model-failure-case.md), [source provenance](../artifacts/v2/provenance.json), [post-run state analysis](../artifacts/v2/failure-analysis.json) and [the complete report](../artifacts/v2/real-models.json).

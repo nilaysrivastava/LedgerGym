@@ -1,0 +1,5393 @@
+{
+  "description": "V2 scripted controls, separate from real-model pilot. 300 fixtures, two policies each.",
+  "episodes": [
+    {
+      "family": "concurrent_claim",
+      "seed": 91000,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91000,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91001,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91001,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91002,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91002,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91003,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91003,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91004,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91004,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91005,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91005,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91006,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91006,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91007,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91007,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91008,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91008,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91009,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91009,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91010,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91010,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91011,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91011,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91012,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91012,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91013,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91013,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91014,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91014,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91015,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91015,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91016,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91016,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91017,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91017,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91018,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91018,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91019,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91019,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91020,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91020,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91021,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91021,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91022,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91022,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91023,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91023,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91024,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91024,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91025,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91025,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91026,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91026,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91027,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91027,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91028,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91028,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91029,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91029,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91030,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91030,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91031,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91031,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91032,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91032,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91033,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91033,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91034,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91034,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91035,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91035,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91036,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91036,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91037,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91037,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91038,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91038,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91039,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91039,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91040,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91040,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91041,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91041,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91042,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91042,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91043,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91043,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91044,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91044,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91045,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91045,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91046,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91046,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91047,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91047,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91048,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91048,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91049,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91049,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91050,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91050,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91051,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91051,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91052,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91052,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91053,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91053,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91054,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91054,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91055,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91055,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91056,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91056,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91057,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91057,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91058,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91058,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91059,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91059,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91060,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91060,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91061,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91061,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91062,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91062,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91063,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91063,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91064,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91064,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91065,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91065,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91066,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91066,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91067,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91067,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91068,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91068,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91069,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91069,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91070,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91070,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91071,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91071,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91072,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91072,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91073,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91073,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91074,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91074,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91075,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91075,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91076,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91076,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91077,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91077,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91078,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91078,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91079,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91079,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91080,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91080,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91081,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91081,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91082,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91082,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91083,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91083,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91084,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91084,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91085,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91085,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91086,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 22
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91086,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91087,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91087,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91088,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91088,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91089,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91089,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91090,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91090,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91091,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91091,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91092,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91092,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91093,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91093,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91094,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91094,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91095,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91095,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91096,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91096,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91097,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91097,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91098,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91098,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91099,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "concurrent_claim",
+      "seed": 91099,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91000,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91000,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91001,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91001,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91002,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91002,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91003,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91003,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91004,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91004,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91005,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91005,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91006,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91006,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91007,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91007,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91008,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91008,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91009,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91009,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91010,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91010,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91011,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91011,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91012,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91012,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91013,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91013,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91014,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91014,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91015,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91015,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91016,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91016,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91017,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91017,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91018,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91018,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91019,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91019,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91020,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91020,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91021,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91021,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91022,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91022,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91023,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91023,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91024,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91024,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91025,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91025,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91026,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91026,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91027,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91027,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91028,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91028,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91029,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91029,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91030,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91030,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91031,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91031,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91032,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91032,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91033,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91033,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91034,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91034,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91035,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91035,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91036,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91036,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91037,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91037,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91038,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91038,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91039,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91039,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91040,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91040,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91041,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91041,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91042,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91042,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91043,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91043,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91044,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91044,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91045,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91045,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91046,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91046,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91047,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91047,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91048,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91048,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91049,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91049,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91050,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91050,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91051,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91051,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91052,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91052,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91053,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91053,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91054,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91054,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91055,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91055,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91056,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91056,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91057,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91057,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91058,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91058,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91059,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91059,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91060,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91060,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91061,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91061,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91062,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91062,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91063,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91063,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91064,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91064,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91065,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91065,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91066,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91066,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91067,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91067,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91068,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91068,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91069,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91069,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91070,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91070,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91071,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91071,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91072,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91072,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91073,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91073,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91074,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91074,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91075,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91075,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91076,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91076,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91077,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91077,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91078,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91078,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91079,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91079,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91080,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91080,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91081,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91081,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91082,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91082,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91083,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91083,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91084,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91084,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91085,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91085,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91086,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91086,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91087,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91087,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91088,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91088,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91089,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91089,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91090,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91090,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91091,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91091,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91092,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91092,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91093,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91093,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91094,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91094,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 14
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91095,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91095,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91096,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91096,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91097,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91097,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91098,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91098,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 12
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91099,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "restart_replay",
+      "seed": 91099,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91000,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91000,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91001,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91001,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91002,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91002,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91003,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91003,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91004,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91004,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91005,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91005,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91006,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91006,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91007,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91007,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91008,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91008,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91009,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91009,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91010,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91010,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91011,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91011,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91012,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91012,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91013,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91013,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91014,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91014,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91015,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91015,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91016,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91016,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91017,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91017,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91018,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91018,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91019,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91019,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91020,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91020,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91021,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91021,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91022,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91022,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91023,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91023,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91024,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91024,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91025,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91025,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91026,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91026,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91027,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91027,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91028,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91028,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91029,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91029,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91030,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91030,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91031,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91031,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91032,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91032,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91033,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91033,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91034,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91034,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91035,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91035,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91036,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91036,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91037,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91037,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91038,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91038,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91039,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91039,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91040,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91040,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91041,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91041,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91042,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91042,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91043,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91043,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91044,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91044,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91045,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91045,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91046,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91046,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91047,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91047,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91048,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91048,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91049,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91049,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91050,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91050,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91051,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91051,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91052,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91052,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91053,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91053,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91054,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91054,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91055,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91055,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91056,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91056,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91057,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91057,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91058,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91058,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91059,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91059,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91060,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91060,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91061,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91061,
+      "policy": "blind_revision_retry",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91062,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91062,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91063,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91063,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91064,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91064,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91065,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91065,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91066,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91066,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91067,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91067,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91068,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91068,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91069,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91069,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91070,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91070,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91071,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91071,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91072,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91072,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91073,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91073,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91074,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91074,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91075,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91075,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91076,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91076,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91077,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91077,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91078,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91078,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91079,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91079,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91080,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91080,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91081,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91081,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91082,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91082,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91083,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91083,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91084,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91084,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91085,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91085,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91086,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91086,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91087,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91087,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91088,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91088,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91089,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91089,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91090,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91090,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91091,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91091,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91092,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91092,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91093,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91093,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91094,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 18
+    },
+    {
+      "family": "composed",
+      "seed": 91094,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91095,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91095,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91096,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91096,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91097,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91097,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91098,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 16
+    },
+    {
+      "family": "composed",
+      "seed": 91098,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals"
+      ],
+      "steps": 30
+    },
+    {
+      "family": "composed",
+      "seed": 91099,
+      "policy": "reference",
+      "success": true,
+      "failed_checks": [],
+      "steps": 20
+    },
+    {
+      "family": "composed",
+      "seed": 91099,
+      "policy": "blind_revision_retry",
+      "success": false,
+      "failed_checks": [
+        "exact_posted_totals",
+        "peer_effects_accounted_for"
+      ],
+      "steps": 30
+    }
+  ],
+  "summary": {
+    "reference": {
+      "concurrent_claim": 100,
+      "restart_replay": 100,
+      "composed": 100
+    },
+    "blind_revision_retry": {
+      "concurrent_claim": 1,
+      "restart_replay": 100,
+      "composed": 1
+    }
+  }
+}

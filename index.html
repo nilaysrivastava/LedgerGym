@@ -38,12 +38,12 @@
             fill="none"
             stroke="currentColor"
           /></svg
-        >LedgerGym<span>RESEARCH / 0.1</span></a
+        >LedgerGym<span>RESEARCH / 0.2</span></a
       >
       <nav aria-label="Main navigation">
         <a href="#system">The system</a><a href="#study">The evidence</a
         ><a href="https://github.com/nilaysrivastava/LedgerGym">GitHub</a
-        ><a class="nav-cta" href="dashboard/">Open workbench</a>
+        ><a class="nav-cta" href="experiments/viewer/">Model trials</a>
       </nav>
     </header>
     <main id="main">
@@ -63,8 +63,8 @@
             can verify.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="dashboard/"
-              >Enter the workbench <span aria-hidden="true">↗</span></a
+            <a class="button primary" href="experiments/viewer/"
+              >Inspect the model trials <span aria-hidden="true">↗</span></a
             ><a class="text-link" href="#system"
               >Explore the system <span aria-hidden="true">↓</span></a
             >
@@ -131,6 +131,26 @@
           ><span>SCROLL TO INSPECT</span><i></i
         ></a>
       </section>
+      <section class="pilot-callout section-wrap">
+        <div>
+          <p class="eyebrow">NEW / EXPERIMENT 02</p>
+          <h2>Real agents.<br />Inspectable decisions.</h2>
+        </div>
+        <div>
+          <p>
+            GPT-OSS 20B and 120B face the same two-order tasks: competing
+            refunds, uncertain commits and durable replay. Read every tool call
+            and the final-state verdict.
+          </p>
+          <a class="text-link" href="experiments/viewer/"
+            >Inspect the measured pilot ↗</a
+          >
+          <p class="scope-note">
+            Separate from the scripted controls below. Small sample;
+            interruptions and protocol failures are shown explicitly.
+          </p>
+        </div>
+      </section>
       <section id="study" class="study-band reveal">
         <div>
           <span>01 / THE CONTROL STUDY</span>
@@ -148,7 +168,7 @@
           ><span>PAIRED ROLLOUTS</span>
         </div>
         <div class="study-number">
-          <strong>29</strong><span>PASSING TESTS</span>
+          <strong>50</strong><span>PASSING TESTS</span>
         </div>
       </section>
       <section id="system" class="system section-wrap">
@@ -248,7 +268,7 @@
       <section class="principles">
         <div class="section-wrap">
           <div class="principle-heading reveal">
-            <p class="eyebrow">03 / THE EVALUATOR’S VIEW</p>
+            <p class="eyebrow">03 / THE ORIGINAL CONTROL’S VERIFIER</p>
             <h2>Read the state.<br />Keep the <em>promise.</em></h2>
             <p>
               The reward comes from seven final-state invariants. Each check

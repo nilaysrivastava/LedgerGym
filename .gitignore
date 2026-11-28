@@ -4,3 +4,4 @@ __pycache__/
 *.egg-info/
 .env
 artifacts/model-*.json
+artifacts/v2/progress.json
