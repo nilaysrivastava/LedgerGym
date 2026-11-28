@@ -1,5 +1,7 @@
 # Explain and inspect LedgerGym in 15 minutes
 
+Start with the [live workbench](https://nilaysrivastava.github.io/LedgerGym/), then reproduce locally.
+
 1. Run `python -m pytest -q`. The Gymnasium checker exercises the declared spaces and deterministic reset/step behavior. Domain tests cover authorization, idempotency conflicts, episode isolation and budget exhaustion.
 2. Run `python -m ledgergym.evaluate --count 100`. This regenerates 600 fixtures and 4,200 trajectories from a fixed split. Confirm the manifest SHA-256 against `artifacts/report.json`.
 3. Open the dashboard. Choose **fresh key retry / lost ack**. At step 5, the first refund commits but returns a timeout. At step 6, a new key creates another refund. The final delta is twice the target, despite a valid-looking final message. Now select **reference** and observe the original key being replayed without another row.

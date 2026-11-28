@@ -1,5 +1,9 @@
 # LedgerGym
 
+[![Verify LedgerGym](https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml/badge.svg)](https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml)
+
+[**Live workbench**](https://nilaysrivastava.github.io/LedgerGym/) · [Measured results](artifacts/report.json) · [Architecture](docs/design.md) · [15-minute walkthrough](docs/walkthrough.md)
+
 **A refund can commit even when its response disappears. Can an agent recover without doing it twice?**
 
 LedgerGym is a Gymnasium-compatible environment and evaluation workbench for stateful tool agents. It combines an ephemeral SQLite ledger, deterministic fault injection, schema-bounded actions, final-state rewards and replayable trajectories. All data are synthetic.
@@ -23,6 +27,12 @@ python -m http.server 3353 --bind 127.0.0.1
 ```
 
 Open http://127.0.0.1:3353/dashboard/ for the policy/fault heatmap, actual tool traces and verifier checks. The local server is for reviewing this checkout, not a production deployment.
+
+## Architecture
+
+![Agent, environment, ledger and verifier](docs/architecture.svg)
+
+The model-facing protocol exposes actions and observations. The trusted evaluator owns task fixtures, the ledger and reward computation. This is a tool-agent boundary, not a sandbox for arbitrary candidate Python.
 
 ## What makes a task difficult
 
@@ -73,6 +83,8 @@ The verifier is a pure trusted function outside the model-facing tool protocol. 
 - `artifacts/manifest.json`: frozen synthetic fixtures and SHA-256 fingerprint.
 - `artifacts/trajectories.jsonl`: every evaluated trajectory.
 - `tests/`: Gymnasium conformance, seed replay, lifecycle isolation, budget, authorization, idempotency conflicts, plausible wrong policies and corrupted-final-state rejection.
+
+The CI workflow runs the test suite on Python 3.11 and 3.12, regenerates the entire study into a fresh directory, and compares every report, manifest and trajectory byte with the committed evidence.
 
 Development and held-out data have disjoint amount ranges and ID prefixes, and different injection templates. The reference author knows the generator; this is not independently blind evaluation. No LLM difficulty, real-world financial safety, production throughput or learned-policy improvement is claimed. Inspect [the design and threat model](docs/design.md) before extending the task.
 

@@ -1,0 +1,36 @@
+name: Verify LedgerGym
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ledgergym-tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: pip install -r requirements.lock
+      - run: pip install -e . --no-deps --no-build-isolation
+      - run: python -m pytest -q --junitxml=/tmp/ledgergym-tests.xml
+      - run: python -m ledgergym.evaluate --count 100 --output /tmp/ledgergym-replay
+      - name: Check regenerated evidence
+        run: |
+          cmp artifacts/report.json /tmp/ledgergym-replay/report.json
+          cmp artifacts/manifest.json /tmp/ledgergym-replay/manifest.json
+          cmp artifacts/trajectories.jsonl /tmp/ledgergym-replay/trajectories.jsonl
+      - run: node --check dashboard/app.js
