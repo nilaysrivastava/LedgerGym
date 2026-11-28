@@ -79,7 +79,7 @@ def run_study(api_key, root):
     out = root / "artifacts" / "v2"
     out.mkdir(exist_ok=True)
     expected = json.loads((root / "experiments" / "pilot-protocol.json").read_text())
-    if expected != protocol():
+    if expected != json.loads(json.dumps(protocol())):
         raise ValueError("Protocol changed after freeze")
     report_path = out / "real-models.json"
     if report_path.exists():
