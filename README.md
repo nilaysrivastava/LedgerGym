@@ -2,9 +2,9 @@
 
 [![Verify LedgerGym](https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml/badge.svg)](https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml)
 
-[**Project website**](https://nilaysrivastava.github.io/LedgerGym/) · [**Evaluation workbench**](https://nilaysrivastava.github.io/LedgerGym/dashboard/) · [Measured results](artifacts/report.json) · [Architecture](docs/design.md) · [15-minute walkthrough](docs/walkthrough.md)
+[**Project website**](https://nilaysrivastava.github.io/LedgerGym/) · [**Agent trials**](https://nilaysrivastava.github.io/LedgerGym/experiments/viewer/) · [**Control study**](https://nilaysrivastava.github.io/LedgerGym/dashboard/) · [Measured model results](artifacts/v2/real-models.json) · [Architecture](docs/design.md) · [15-minute walkthrough](docs/walkthrough.md)
 
-**A refund can commit even when its response disappears. Can an agent recover without doing it twice?**
+**A valid API request can still over-refund an order. Can an agent reconcile what actually changed?**
 
 LedgerGym is a Gymnasium-compatible environment and evaluation workbench for stateful tool agents. It combines an ephemeral SQLite ledger, deterministic fault injection, schema-bounded actions, final-state rewards and replayable trajectories. All data are synthetic.
 
@@ -12,7 +12,7 @@ An independent research project by **Nilay Srivastava**, developed with AI-assis
 
 ![LedgerGym website](docs/landing.png)
 
-[Inspect the model-trial page](docs/model-trials.png) · [Inspect the original workbench](docs/workbench.png)
+[See the complete overview](docs/homepage-story.png) · [Inspect the model-trial page](docs/model-trials.png) · [Inspect the control study](docs/workbench.png)
 
 ## New in 0.2: transactions under uncertainty
 
@@ -61,7 +61,7 @@ Open http://127.0.0.1:3353/dashboard/ for the policy/fault heatmap, actual tool 
 
 ## Website and workbench
 
-The static website introduces the environment through a six-face CSS 3D ledger, floating verification cards, pointer depth, scroll parallax and accessible scenario tabs. Each scenario links to the matching policy/fault trace in the workbench. Motion respects `prefers-reduced-motion`; layouts are checked at 320px and 390px. Fonts are self-hosted and no graphics framework is required.
+The website follows one recorded refund case from task to competing write, stale-amount retry and verifier verdict. A shared midnight/citrus design system connects the overview, actual model trials and scripted control study. The guided case deep-links to its exact model step; the replay uses readable action names and optional exact JSON. The original single-order matrix remains available as an explicit disclosure. Keyboard chapter navigation, a mobile menu, reduced-motion support and self-hosted typography keep the presentation usable. [Design rationale and references](design-system/ledgergym/MASTER.md).
 
 ## Architecture
 
@@ -182,4 +182,4 @@ with gym.make('LedgerGym-Refund-v0', family='lost_ack') as env:
 - [Gymnasium custom environments](https://gymnasium.farama.org/introduction/create_custom_env/)
 - [SQLite transaction control](https://docs.python.org/3/library/sqlite3.html#transaction-control)
 
-Website fonts: Outfit, IBM Plex Sans and IBM Plex Mono, SIL Open Font License, bundled alongside the assets. All task records are synthetic; no employer or customer data are used.
+Website fonts: Manrope, Instrument Serif and IBM Plex Mono, SIL Open Font License, bundled alongside the assets. Earlier Outfit/Plex assets remain with their original licenses. All task records are synthetic; no employer or customer data are used.

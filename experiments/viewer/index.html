@@ -3,144 +3,347 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>LedgerGym — The model trials</title>
-    <link rel="stylesheet" href="../../landing.css" />
-    <link rel="stylesheet" href="study.css" />
-    <script src="study.js" defer></script>
+    <link
+      rel="canonical"
+      href="https://nilaysrivastava.github.io/LedgerGym/experiments/viewer/"
+    />
+    <meta
+      property="og:url"
+      content="https://nilaysrivastava.github.io/LedgerGym/experiments/viewer/"
+    />
+    <meta name="theme-color" content="#080d19" />
+    <title>LedgerGym — The actual agent trials</title>
+    <meta
+      name="description"
+      content="Inspect actual AI-agent actions and their effects. Compare valid final states, explicit completion and provider interruptions, with replayable evidence."
+    />
+    <meta property="og:title" content="LedgerGym — The actual agent trials" />
+    <meta
+      property="og:description"
+      content="Inspect actual AI-agent actions and their effects. Compare valid final states, explicit completion and provider interruptions, with replayable evidence."
+    />
+    <meta
+      property="og:image"
+      content="https://nilaysrivastava.github.io/LedgerGym/docs/landing.png"
+    />
+    <link rel="stylesheet" href="../../assets/site.css?v=3" />
+    <link rel="stylesheet" href="study.css?v=3" />
+    <script src="../../assets/site.js?v=3" defer></script>
+    <script src="study.js?v=3" defer></script>
   </head>
   <body>
-    <a class="skip" href="#main">Skip to results</a>
-    <header class="nav">
-      <a class="brand" href="../../">LedgerGym<span>RESEARCH / 0.2</span></a>
-      <nav aria-label="Main navigation">
-        <a href="../../dashboard/">Scripted controls</a
-        ><a href="https://github.com/nilaysrivastava/LedgerGym">Source ↗</a>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../../" aria-label="LedgerGym home"
+          ><svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path
+              d="m4 10 12-6 12 6-12 6L4 10Zm0 6 12 6 12-6M4 22l12 6 12-6"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            /></svg
+          >LedgerGym<span class="brand-dot">.</span></a
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="../../">Overview</a
+          ><a href="../../experiments/viewer/" aria-current="page"
+            >Agent trials</a
+          ><a href="../../dashboard/">Control study</a
+          ><a
+            class="source-link"
+            href="https://github.com/nilaysrivastava/LedgerGym"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
     </header>
-    <main id="main" class="study-main">
-      <section class="trial-intro">
-        <div>
-          <p class="eyebrow">
-            <span class="signal"></span> EXPERIMENT 02 / REAL MODEL TRIALS
-          </p>
-          <h1>Trust the state.<br /><em>Inspect the agent.</em></h1>
-        </div>
-        <div class="trial-note">
-          <span class="tag">GROQ FREE · NATIVE TOOL CALLING</span>
-          <p>
-            Two models. The same six cases. Every action retained, every outcome
-            checked against the ledger.
-          </p>
-          <p class="small">
-            A small descriptive pilot, with a protocol committed before
-            inference. These are actual model responses, separate from the 4,200
-            scripted controls.
-          </p>
-        </div>
+    <main id="main" class="wrap">
+      <section class="page-intro">
+        <p class="breadcrumb">
+          <a href="../../">Overview</a><span aria-hidden="true">/</span
+          ><span>Agent trials</span>
+        </p>
+        <p class="eyebrow">
+          <span class="dot"></span> THE EVIDENCE BEHIND THE STORY
+        </p>
+        <h1>What the agents<br /><em>actually did.</em></h1>
+        <p class="intro-copy">
+          Two models attempted the same six refund tasks. Here you can inspect
+          their
+          <strong
+            >actual tool calls, the system’s responses and the resulting
+            ledger.</strong
+          >
+          These are recorded model runs, not the scripted control study.
+        </p>
+        <a class="text-link back-story" href="../../#story"
+          >← Start with the guided case</a
+        >
       </section>
-      <section class="trial-stats" aria-label="Study totals">
-        <div><strong id="n">—</strong><span>MODEL EPISODES</span></div>
-        <div><strong>3</strong><span>COMPOSED FAULT FAMILIES</span></div>
-        <div>
-          <strong id="negatives">—</strong><span>INVALID STATES REJECTED</span>
-        </div>
-        <div>
-          <strong id="valid">—</strong><span>VALID STATES ACCEPTED</span>
-        </div>
-      </section>
-      <section class="results-section">
-        <div class="section-top">
+      <section
+        class="page-section model-summary-section"
+        aria-labelledby="summary-heading"
+      >
+        <div class="evidence-title">
           <div>
-            <p class="eyebrow">01 / MEASURED OUTCOMES</p>
-            <h2>A score needs a denominator.</h2>
+            <p class="label">12 ATTEMPTS / 3 FAILURE FAMILIES</p>
+            <h2 id="summary-heading">First, separate the outcomes.</h2>
           </div>
-          <p>
-            Success requires an explicit finish with every state invariant
-            satisfied. API interruptions stay visible and count separately.
+          <p class="small">
+            A correct ledger is one measure. Explicitly submitting the task is
+            another. We preserve both, and keep provider interruptions separate.
           </p>
         </div>
-        <div id="results" class="result-grid" aria-live="polite">
-          Loading committed evidence…
+        <div id="results" class="model-summary">
+          <p class="empty-state">Loading the committed model results…</p>
         </div>
-        <p class="small">
-          Six episodes per model cannot support a general ranking. Known
-          synthetic generator; no independent blind test. Temperature 0 · low
-          reasoning effort · 30 tool calls per episode.
+        <details class="metric-explainer">
+          <summary>
+            What do “valid state”, “completed” and “interrupted” mean?
+          </summary>
+          <div>
+            <p>
+              <strong>Valid state:</strong> the final ledger passes all ten
+              state checks.
+            </p>
+            <p>
+              <strong>Completed:</strong> the agent calls finish while those
+              checks pass. A correct ledger followed by prose instead of finish
+              is a protocol failure.
+            </p>
+            <p>
+              <strong>Interrupted:</strong> the provider or transport stops the
+              run. We don’t infer an agent failure from that error. A wrong
+              write already committed before the interruption is still reported
+              as an observed mistake.
+            </p>
+          </div>
+        </details>
+        <p class="small pilot-limit">
+          Six cases per model cannot establish a general ranking. Known
+          synthetic generator · temperature 0 · low reasoning effort ·
+          30-tool-call budget.
         </p>
       </section>
-      <section>
-        <div class="section-top">
+      <section
+        id="replay"
+        class="page-section replay-section"
+        aria-labelledby="replay-heading"
+      >
+        <div class="evidence-title">
           <div>
-            <p class="eyebrow">02 / THE TRACE ROOM</p>
-            <h2>Follow the decisions.</h2>
+            <p class="label">FROM EXPLANATION TO THE COMPLETE TRACE</p>
+            <h2 id="replay-heading">Follow one run, step by step.</h2>
           </div>
-          <p>
-            Open any measured episode. Read the exact arguments and
-            observations, then compare its final ledger with the verifier.
-          </p>
+          <a href="../../#story" class="text-link"
+            >Return to the story <span aria-hidden="true">↗</span></a
+          >
         </div>
-        <label class="episode-label" for="episode"
-          >Model / scenario / seed</label
-        ><select id="episode"></select>
-        <div class="trial-workspace">
-          <div>
-            <div class="panel-head">
-              TOOL TRAJECTORY <span id="step-count"></span>
-            </div>
-            <ol id="trace" class="trial-trace"></ol>
+        <div class="run-toolbar">
+          <div class="form-field">
+            <label for="episode">Choose a model and a case</label
+            ><select id="episode" disabled>
+              <option>Loading recorded runs…</option>
+            </select>
           </div>
-          <aside>
-            <div class="panel-head">FINAL-STATE ORACLE</div>
-            <div id="verdict"></div>
-            <details>
-              <summary>Final ledger and durable journal</summary>
+          <div class="run-toolbar-note">
+            <span class="tag neutral" id="run-status">RECORDED EVIDENCE</span
+            ><a id="permalink" class="text-link" href="#replay"
+              >Link to this moment ↗</a
+            >
+          </div>
+        </div>
+        <p id="run-context" class="run-context">Loading the selected task…</p>
+        <div id="run-finding" class="run-finding" hidden></div>
+        <div class="replay-workspace">
+          <div class="timeline-panel">
+            <div class="panel-title">
+              <span>THE AGENT’S ACTIONS</span><span id="step-count"></span>
+            </div>
+            <ol id="trace" class="timeline-list"></ol>
+          </div>
+          <div class="moment-panel">
+            <div class="panel-title">
+              <span>THE SELECTED MOMENT</span><span id="moment-number"></span>
+            </div>
+            <div id="moment" aria-live="polite" aria-atomic="true">
+              <p class="empty-state">Choose a recorded step.</p>
+            </div>
+            <div class="step-navigation">
+              <button class="button" id="step-prev" disabled>
+                ← Previous step</button
+              ><button class="button" id="step-next" disabled>
+                Next step →
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="end-state">
+          <div>
+            <p class="label">AFTER THE LAST RECORDED ACTION</p>
+            <h3 id="verdict-title">Final state</h3>
+            <p id="verdict-note" class="small"></p>
+            <div id="state-status"></div>
+            <div class="table-scroll totals-table">
+              <table>
+                <caption>
+                  Required and posted refund totals
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Assigned order</th>
+                    <th scope="col">Target</th>
+                    <th scope="col">Posted</th>
+                  </tr>
+                </thead>
+                <tbody id="totals"></tbody>
+              </table>
+            </div>
+            <p class="tiny">
+              Display: simulated US dollars. Underlying amounts are integer
+              cents. Pending reservations are visible in the raw ledger.
+            </p>
+          </div>
+          <div>
+            <details class="raw-details">
+              <summary id="check-summary">Inspect the verifier checks</summary>
+              <div id="verdict"></div>
+            </details>
+            <details class="raw-details">
+              <summary>Inspect the final ledger and operation journal</summary>
               <pre id="ledger"></pre>
             </details>
-          </aside>
+          </div>
+        </div>
+        <p class="load-error" id="load-error" role="alert"></p>
+      </section>
+      <section class="page-section evidence-method">
+        <div>
+          <p class="label">WHY THESE TASKS?</p>
+          <h2>One goal. Three kinds of trouble.</h2>
+          <p class="subtle">
+            The agent must reconcile both orders to their final refund targets.
+            Each family puts a different kind of uncertainty in its way.
+          </p>
+        </div>
+        <div class="family-notes">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Competing refunds</h3>
+              <p>
+                Another worker changes the balance between a read and a write.
+                Updating the revision alone can leave the amount stale.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Response lost after commit</h3>
+              <p>
+                The write succeeds, then the worker connection reopens before
+                acknowledging. A stable operation key can replay the existing
+                effect safely.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Combined failures</h3>
+              <p>
+                Competing writes, uncertain acknowledgements, settlement delays
+                and an untrusted customer note appear together.
+              </p>
+            </div>
+          </article>
         </div>
       </section>
-      <section class="study-method">
+      <section class="evidence-files page-section">
         <div>
-          <p class="eyebrow">03 / WHY THIS IS HARDER</p>
-          <h2>A valid API call can still<br />be the wrong action.</h2>
-          <p>
-            A competing refund lands between a read and a write. A connection
-            resets after a successful commit. Settlement changes the revision
-            again. Agents must reconcile the amount and the operation identity
-            across both orders.
+          <p class="label">REPRODUCE, DON’T TAKE OUR WORD FOR IT</p>
+          <h2>Every result has a source.</h2>
+          <p class="small">
+            The protocol was committed before inference. All 158 executed tool
+            steps replay exactly without an API key. This is a small research
+            prototype, not a production reliability claim.
           </p>
         </div>
-        <div>
-          <h3>The verifier faces tests, too.</h3>
-          <p id="audit-description"></p>
-          <p>
-            Alternate solutions may split refunds into multiple operations.
-            Storage order and opaque key names do not determine success.
-            Extended-budget acceptance tests are separate from the 30-step model
-            trial.
-          </p>
-          <p>
-            <a href="../pilot-protocol.json">Frozen protocol ↗</a> ·
-            <a href="../../artifacts/v2/real-models.json"
-              >Full model report ↗</a
-            >
-            ·
-            <a href="../../artifacts/v2/provider-events.jsonl"
-              >Provider events ↗</a
-            >
-            ·
-            <a href="../../artifacts/v2/verifier-audit.json"
-              >Verifier audit ↗</a
-            >
-          </p>
+        <div class="file-links">
+          <a href="../pilot-protocol.json"
+            >Frozen protocol <span>Prompt, tasks and budgets ↗</span></a
+          ><a href="../../artifacts/v2/real-models.json"
+            >Full model report <span>Every run and final state ↗</span></a
+          ><a href="../../artifacts/v2/provider-events.jsonl"
+            >Provider events <span>Responses, usage and errors ↗</span></a
+          ><a href="../../artifacts/v2/failure-analysis.json"
+            >State-error analysis
+            <span>Committed mistakes, separately classified ↗</span></a
+          >
         </div>
       </section>
-      <p id="load-error" role="alert"></p>
+      <section class="continuation">
+        <div>
+          <h2>Next: test the test itself.</h2>
+          <p>
+            Known-good and deliberately flawed scripts help check whether the
+            environment distinguishes the behaviors it should.
+          </p>
+        </div>
+        <a class="button primary" href="../../dashboard/"
+          >Explore the control study <span aria-hidden="true">→</span></a
+        >
+      </section>
     </main>
-    <footer>
-      LedgerGym / independent research by Nilay Srivastava. AI-assisted
-      implementation. Synthetic records only. No production users or RL
-      training.
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="brand" href="../../"
+            ><svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path
+                d="m4 10 12-6 12 6-12 6L4 10Zm0 6 12 6 12-6M4 22l12 6 12-6"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            >LedgerGym<span class="brand-dot">.</span></a
+          >
+          <p>
+            A small world for testing a big question: can an AI agent leave a
+            system in the right state?
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="../../">Overview</a
+          ><a href="../../experiments/viewer/">Agent trials</a
+          ><a href="../../dashboard/">Control study</a
+          ><a
+            href="https://github.com/nilaysrivastava/LedgerGym/blob/main/docs/transactional-environment.md"
+            >Methodology ↗</a
+          ><a
+            href="https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml"
+            >Tests &amp; reproducibility ↗</a
+          >
+        </nav>
+        <div class="footer-meta">
+          <span
+            >Independent research by Nilay Srivastava · AI-assisted
+            implementation</span
+          ><span
+            >Synthetic data. No real payments. No RL training claimed.</span
+          >
+        </div>
+      </div>
     </footer>
   </body>
 </html>

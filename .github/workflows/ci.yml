@@ -35,6 +35,7 @@ jobs:
           cmp artifacts/trajectories.jsonl /tmp/ledgergym-replay/trajectories.jsonl
       - run: node --check dashboard/app.js
       - run: node --check landing.js
+      - run: node --check assets/site.js
       - run: node --check experiments/viewer/study.js
       - run: python -m ledgergym.replay_v2
       - name: Reproduce v2 verifier audit

@@ -3,383 +3,552 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>LedgerGym — Verify the effect</title>
+    <link rel="canonical" href="https://nilaysrivastava.github.io/LedgerGym/" />
+    <meta
+      property="og:url"
+      content="https://nilaysrivastava.github.io/LedgerGym/"
+    />
+    <meta name="theme-color" content="#080d19" />
+    <title>LedgerGym — When a valid request leaves the wrong result</title>
     <meta
       name="description"
-      content="A stateful agent evaluation lab. Explore 600 synthetic tasks, 4,200 reproducible trajectories and rewards grounded in the ledger."
+      content="An interactive AI-agent evaluation lab. Follow a real refund mistake, understand the verifier, and inspect every measured model run."
     />
-    <meta name="theme-color" content="#f3f5ef" />
-    <meta property="og:title" content="LedgerGym — Verify the effect" />
+    <meta
+      property="og:title"
+      content="LedgerGym — When a valid request leaves the wrong result"
+    />
     <meta
       property="og:description"
-      content="A stateful agent evaluation lab with fault injection, replayable trajectories and final-state rewards."
+      content="An interactive AI-agent evaluation lab. Follow a real refund mistake, understand the verifier, and inspect every measured model run."
     />
     <meta
       property="og:image"
-      content="https://nilaysrivastava.github.io/LedgerGym/docs/workbench.png"
+      content="https://nilaysrivastava.github.io/LedgerGym/docs/landing.png"
     />
-    <link rel="canonical" href="https://nilaysrivastava.github.io/LedgerGym/" />
-    <link rel="stylesheet" href="landing.css" />
-    <script src="landing.js" defer></script>
+    <link rel="stylesheet" href="./assets/site.css?v=3" />
+    <link rel="stylesheet" href="landing.css?v=3" />
+    <script src="./assets/site.js?v=3" defer></script>
+    <script src="landing.js?v=3" defer></script>
   </head>
   <body>
-    <a class="skip" href="#main">Skip to the experiment</a>
-    <header class="nav">
-      <a class="brand" href="#" aria-label="LedgerGym home"
-        ><svg viewBox="0 0 32 32" aria-hidden="true">
-          <path
-            d="M3 7 16 1l13 6v18l-13 6-13-6Z"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          />
-          <path
-            d="m3 7 13 7 13-7M16 14v17M9 4l14 7M3 16l13 7 13-7"
-            fill="none"
-            stroke="currentColor"
-          /></svg
-        >LedgerGym<span>RESEARCH / 0.2</span></a
-      >
-      <nav aria-label="Main navigation">
-        <a href="#system">The system</a><a href="#study">The evidence</a
-        ><a href="https://github.com/nilaysrivastava/LedgerGym">GitHub</a
-        ><a class="nav-cta" href="experiments/viewer/">Model trials</a>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./" aria-label="LedgerGym home"
+          ><svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path
+              d="m4 10 12-6 12 6-12 6L4 10Zm0 6 12 6 12-6M4 22l12 6 12-6"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            /></svg
+          >LedgerGym<span class="brand-dot">.</span></a
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="./" aria-current="page">Overview</a
+          ><a href="./experiments/viewer/">Agent trials</a
+          ><a href="./dashboard/">Control study</a
+          ><a
+            class="source-link"
+            href="https://github.com/nilaysrivastava/LedgerGym"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
     </header>
     <main id="main">
-      <section class="hero">
+      <section class="hero wrap">
         <div class="hero-copy">
           <p class="eyebrow">
-            <span class="signal"></span> A LAB FOR STATEFUL AGENTS
+            <span class="dot"></span> AN INTERACTIVE LAB FOR AI AGENTS
           </p>
-          <h1>Every action<br />leaves a <em>trace.</em></h1>
-          <p class="lead">
-            A refund commits. The response disappears.<br />What should an agent
-            do next?
+          <h1>The API accepted it.<br /><em>The refund was wrong.</em></h1>
+          <p class="hero-lead">
+            An AI agent can follow the rules of an API and still make the wrong
+            decision. LedgerGym makes that gap visible.
           </p>
           <p class="hero-description">
-            Explore a world of uncertain responses, stale balances and delayed
-            effects. LedgerGym turns the state left behind into something you
-            can verify.
+            We give agents simulated refund tasks, introduce failures, and check
+            the ledger they leave behind. Follow one real model’s mistake—then
+            inspect the evidence.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="experiments/viewer/"
-              >Inspect the model trials <span aria-hidden="true">↗</span></a
-            ><a class="text-link" href="#system"
-              >Explore the system <span aria-hidden="true">↓</span></a
+            <a class="button primary" href="#story"
+              >Follow the case <span aria-hidden="true">↓</span></a
+            ><a class="text-link" href="experiments/viewer/"
+              >Explore the agent trials <span aria-hidden="true">↗</span></a
             >
           </div>
-          <div class="hero-note">
-            <span class="tiny-icon">⌘</span> Gymnasium-compatible ·
-            deterministic · public source
-          </div>
+          <p class="hero-footnote">
+            A research prototype. All money and customer records are simulated.
+          </p>
         </div>
-        <div
-          class="scene"
-          aria-label="Three-dimensional illustration of a ledger passing through seven verification checks"
+        <figure
+          class="ledger-scene"
+          aria-label="A simulated refund of 69 dollars and 10 cents exceeds its target of 55 dollars and 3 cents"
         >
-          <div class="scene-halo"></div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <span class="scene-caption">THE PROOF ENGINE</span>
-          <div class="assembly">
-            <div class="cube">
-              <div class="face front">
-                <span class="face-label">LEDGER / FINAL STATE</span>
-                <div class="face-grid">
-                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                  ><i></i>
+          <div class="scene-grid" aria-hidden="true"></div>
+          <div class="scene-orbit" aria-hidden="true"></div>
+          <div class="receipt-stack">
+            <div class="receipt-shadow" aria-hidden="true"></div>
+            <div class="receipt-back" aria-hidden="true">
+              <span>PEER REFUND</span><strong>+$14.07</strong>
+            </div>
+            <div class="receipt-main">
+              <div class="receipt-top">
+                <span class="label">THE RESULTING LEDGER</span
+                ><span class="receipt-dots" aria-hidden="true">•••</span>
+              </div>
+              <p class="receipt-caption">Total refunded</p>
+              <strong class="receipt-total">$69.10</strong>
+              <div class="receipt-target">
+                <span>Required total</span><strong>$55.03</strong>
+              </div>
+              <div class="receipt-breakdown">
+                <div>
+                  <i class="history"></i><span>Earlier refund</span
+                  ><b>$12.81</b>
                 </div>
-                <div class="face-total">
-                  <span>ONE LOGICAL EFFECT</span><b>01</b>
+                <div>
+                  <i class="peer"></i><span>Another worker</span><b>$14.07</b>
+                </div>
+                <div>
+                  <i class="agent"></i><span>The AI’s refund</span><b>$42.22</b>
                 </div>
               </div>
-              <div class="face back"></div>
-              <div class="face right">
-                <span>ATOMIC<br />SCOPED<br />REPLAYABLE</span>
+              <div class="receipt-excess">
+                <span>Over target</span><strong>+$14.07</strong>
               </div>
-              <div class="face left"></div>
-              <div class="face top">
-                <div class="top-mark">L<span>G</span></div>
-                <span>STATE &gt; CLAIM</span>
+              <div class="receipt-bottom">
+                <span>REQUEST ACCEPTED</span><span>OUTCOME INCORRECT</span>
               </div>
-              <div class="face bottom"></div>
-            </div>
-            <div class="floating-card card-check">
-              <span class="card-kicker">VERIFIER / 07</span
-              ><strong>Effect confirmed.</strong>
-              <div><span>Exact amount</span><b>✓</b></div>
-              <div><span>Single effect</span><b>✓</b></div>
-              <div><span>Settled state</span><b>✓</b></div>
-              <div class="card-line"></div>
-              <span class="card-bottom">reward grounded in state</span>
-            </div>
-            <div class="floating-card card-timeout">
-              <span class="mini-dot"></span> RESPONSE LOST
-              <code>commit: unknown</code>
-            </div>
-            <div class="floating-card card-key">
-              <span>idempotency key</span><code>case-100000</code
-              ><i>REUSE ON RETRY</i>
             </div>
           </div>
-          <span class="scene-floor"
-            >OBSERVE &nbsp; / &nbsp; ACT &nbsp; / &nbsp; RECONCILE</span
-          >
-        </div>
-        <a class="scroll-cue" href="#study"
-          ><span>SCROLL TO INSPECT</span><i></i
-        ></a>
+          <figcaption>
+            <span class="scene-index">01 / A REAL MODEL TRACE</span
+            ><span>GPT-OSS 20B · case 260002</span>
+          </figcaption>
+        </figure>
       </section>
-      <section class="pilot-callout section-wrap">
-        <div>
-          <p class="eyebrow">NEW / EXPERIMENT 02</p>
-          <h2>Real agents.<br />Inspectable decisions.</h2>
-        </div>
-        <div>
+      <section class="definition-strip">
+        <div class="wrap definition-inner">
+          <p class="label">WHAT IS AN AGENT GYM?</p>
           <p>
-            GPT-OSS 20B and 120B face the same two-order tasks: competing
-            refunds, uncertain commits and durable replay. Read every tool call
-            and the final-state verdict.
-          </p>
-          <a class="text-link" href="experiments/viewer/"
-            >Inspect the measured pilot ↗</a
-          >
-          <p class="scope-note">
-            Separate from the scripted controls below. Small sample;
-            interruptions and protocol failures are shown explicitly.
-          </p>
-        </div>
-      </section>
-      <section id="study" class="study-band reveal">
-        <div>
-          <span>01 / THE CONTROL STUDY</span>
-          <h2>Evidence you can replay.</h2>
-          <p>
-            Measured on deterministic controls.<br />Every outcome links back to
-            a trajectory.
-          </p>
-        </div>
-        <div class="study-number">
-          <strong data-metric="tasks">600</strong><span>SYNTHETIC TASKS</span>
-        </div>
-        <div class="study-number">
-          <strong data-metric="rollouts">4,200</strong
-          ><span>PAIRED ROLLOUTS</span>
-        </div>
-        <div class="study-number">
-          <strong>50</strong><span>PASSING TESTS</span>
-        </div>
-      </section>
-      <section id="system" class="system section-wrap">
-        <div class="section-intro reveal">
-          <p class="eyebrow">02 / A SMALL WORLD WITH REAL FAILURE MODES</p>
-          <h2>
-            Reliable in the happy path.<br /><span
-              >Interesting everywhere else.</span
+            A practice world for AI:
+            <strong
+              >a task, a set of tools, and a way to check the result.</strong
             >
-          </h2>
-          <p>
-            Six task families put an agent’s decisions under pressure. Pick a
-            fault to see how a plausible shortcut changes the outcome.
+            This one tests whether agents can handle refunds when responses are
+            uncertain and other workers change the state.
           </p>
         </div>
-        <div class="fault-experiment reveal">
-          <div class="fault-tabs" role="tablist" aria-label="Fault experiments">
+      </section>
+      <section id="story" class="section wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">
+              <span class="section-number">01</span> THE CASE
+            </p>
+            <h2>One refund.<br /><em>Four revealing moments.</em></h2>
+          </div>
+          <p>
+            No ML background needed. Walk through a recorded model run and see
+            why a successful request can leave the wrong result.
+          </p>
+        </div>
+        <div class="case-shell">
+          <div
+            class="case-tabs"
+            role="tablist"
+            aria-label="Refund case chapters"
+          >
             <button
+              id="chapter-0"
               role="tab"
-              id="tab-lost"
               aria-selected="true"
-              aria-controls="fault-panel"
-              data-fault="lost"
+              aria-controls="case-panel"
+              data-chapter="0"
             >
-              Lost response<span>01</span></button
+              <span>01</span>The task</button
             ><button
+              id="chapter-1"
               role="tab"
-              id="tab-stale"
               aria-selected="false"
               tabindex="-1"
-              aria-controls="fault-panel"
-              data-fault="stale"
+              aria-controls="case-panel"
+              data-chapter="1"
             >
-              Stale balance<span>02</span></button
+              <span>02</span>Another refund</button
             ><button
+              id="chapter-2"
               role="tab"
-              id="tab-delay"
               aria-selected="false"
               tabindex="-1"
-              aria-controls="fault-panel"
-              data-fault="delay"
+              aria-controls="case-panel"
+              data-chapter="2"
             >
-              Delayed effect<span>03</span>
+              <span>03</span>The mistake</button
+            ><button
+              id="chapter-3"
+              role="tab"
+              aria-selected="false"
+              tabindex="-1"
+              aria-controls="case-panel"
+              data-chapter="3"
+            >
+              <span>04</span>The verdict
             </button>
           </div>
           <div
-            class="fault-content"
+            id="case-panel"
+            class="case-panel"
             role="tabpanel"
-            id="fault-panel"
-            aria-labelledby="tab-lost"
+            aria-labelledby="chapter-0"
+            tabindex="0"
           >
-            <div class="mini-ledger" aria-hidden="true">
-              <div class="mini-ledger-header">
-                <span>CASE / 100000</span><b>LIVE STATE</b>
-              </div>
-              <div class="ledger-row">
-                <span>Expected refund</span
-                ><strong id="fault-target">1,433¢</strong>
-              </div>
-              <div class="ledger-row danger">
-                <span>Observed effect</span
-                ><strong id="fault-observed">2,866¢</strong>
-              </div>
-              <div class="ledger-visual">
-                <span class="receipt receipt-one"
-                  >REFUND<br /><b>01</b><i></i><i></i><i></i></span
-                ><span class="receipt receipt-two"
-                  >REFUND<br /><b>02</b><i></i><i></i><i></i></span
-                ><span class="receipt-stamp" id="fault-stamp"
-                  >DUPLICATE EFFECT</span
-                >
-              </div>
-            </div>
-            <div class="fault-copy">
-              <span class="eyebrow" id="fault-label">THE FRESH-KEY RETRY</span>
-              <h3 id="fault-title">
-                The write happened.<br />The response didn’t.
-              </h3>
-              <p id="fault-description">
-                A timeout leaves the agent uncertain. Retrying with a new key
-                creates another refund. The final message looks fine; the ledger
-                contains two effects.
+            <div class="case-explanation">
+              <p class="eyebrow" id="case-kicker">THE STARTING POINT</p>
+              <h3 id="case-title">Bring the total refund to $55.03.</h3>
+              <p id="case-copy">
+                The customer already received $12.81. The agent needs to refund
+                the remaining $42.22, rather than the whole target again.
               </p>
-              <div class="fault-result">
-                <span>VERIFIER OUTCOME</span><strong>FAIL</strong>
+              <p id="case-lesson" class="case-lesson">
+                The goal is a final total—not an extra payment.
+              </p>
+              <details class="raw-details">
+                <summary>Show the recorded tool data</summary>
+                <pre id="case-code">Loading the saved model trace…</pre>
+              </details>
+            </div>
+            <div class="case-ledger">
+              <div class="case-ledger-top">
+                <span class="label">ONE ORDER / SIMULATED USD</span
+                ><span id="case-step" class="tag neutral">STEP 03</span>
               </div>
-              <a
-                id="fault-link"
-                class="text-link"
-                href="dashboard/?policy=fresh_key_retry&amp;family=lost_ack"
-                >Inspect this trajectory <span aria-hidden="true">↗</span></a
+              <div class="ledger-equation" id="case-equation">
+                <div><span>Already refunded</span><strong>$12.81</strong></div>
+                <div>
+                  <span>Agent’s planned refund</span><strong>$42.22</strong>
+                </div>
+              </div>
+              <div class="total-line">
+                <span id="case-total-label">Planned final total</span
+                ><strong id="case-total">$55.03</strong>
+              </div>
+              <div class="target-track" aria-hidden="true">
+                <div id="case-track"></div>
+                <i></i>
+              </div>
+              <div class="case-target">
+                <span>Required total</span><span id="case-target">$55.03</span>
+              </div>
+              <p id="case-status" class="ledger-status">
+                The initial arithmetic is correct.
+              </p>
+            </div>
+          </div>
+          <div class="case-bottom">
+            <p
+              id="case-progress"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              Chapter 1 of 4 · The task
+            </p>
+            <div>
+              <button id="case-prev" class="button" disabled>Previous</button
+              ><button id="case-next" class="button primary">
+                Next: another refund <span aria-hidden="true">→</span></button
+              ><a
+                id="case-open-trace"
+                class="button primary"
+                href="experiments/viewer/?episode=gpt-oss-20b-concurrent_claim-260002&amp;step=5#replay"
+                hidden
+                >Inspect the full trace <span aria-hidden="true">↗</span></a
               >
             </div>
           </div>
         </div>
+        <p class="case-source small">
+          A simplified view of one order in a two-order task. Amounts are
+          displayed as simulated US dollars; the environment uses integer cents.
+          The episode later hit a provider parsing error. That interruption is
+          reported separately from the over-refund already committed.
+        </p>
+        <noscript
+          ><p class="notice">
+            JavaScript enables the guided case. You can also
+            <a class="inline-link" href="docs/model-failure-case.md"
+              >read the complete recorded failure</a
+            >.
+          </p></noscript
+        >
       </section>
-      <section class="principles">
-        <div class="section-wrap">
-          <div class="principle-heading reveal">
-            <p class="eyebrow">03 / THE ORIGINAL CONTROL’S VERIFIER</p>
-            <h2>Read the state.<br />Keep the <em>promise.</em></h2>
+      <section class="system-section section section-rule">
+        <div class="wrap">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">
+                <span class="section-number">02</span> THE IDEA BEHIND THE CASE
+              </p>
+              <h2>Don’t grade the answer.<br /><em>Check what changed.</em></h2>
+            </div>
             <p>
-              The reward comes from seven final-state invariants. Each check
-              guards a different way of appearing to finish while leaving the
-              task unresolved.
+              The agent chooses the actions. The environment changes the state.
+              A separate verifier decides whether the actual result meets the
+              task.
             </p>
           </div>
-          <div class="principle-grid">
-            <article class="principle reveal">
-              <span class="principle-icon">[ = ]</span>
-              <h3>The exact effect</h3>
+          <div class="system-flow">
+            <article>
+              <span class="flow-index">01 / ASSIGN</span>
+              <div class="flow-icon" aria-hidden="true">[ → ]</div>
+              <h3>Give it a task.</h3>
               <p>
-                The eligible amount must match the actual refund. Requests,
-                policy caps and remaining balances all matter.
+                Two orders, refund targets and a policy. The agent can read
+                state and request refunds through bounded tools.
               </p>
-              <span>EXACT AMOUNT · BOUNDED TOTAL</span>
             </article>
-            <article class="principle reveal">
-              <span class="principle-icon">[ 1 ]</span>
-              <h3>One logical operation</h3>
+            <article>
+              <span class="flow-index">02 / DISRUPT</span>
+              <div class="flow-icon" aria-hidden="true">[ ≠ ]</div>
+              <h3>Make reality awkward.</h3>
               <p>
-                A repeated request must replay its original effect. Settlement
-                must complete before the episode is submitted.
+                A competing refund, an uncertain acknowledgement, delayed
+                posting or a misleading customer note.
               </p>
-              <span>SINGLE EFFECT · SETTLED STATE</span>
             </article>
-            <article class="principle reveal">
-              <span class="principle-icon">[ ✓ ]</span>
-              <h3>The right boundaries</h3>
+            <article>
+              <span class="flow-index">03 / VERIFY</span>
+              <div class="flow-icon" aria-hidden="true">[ = ]</div>
+              <h3>Inspect the ledger.</h3>
               <p>
-                Preserve historical state, stay within the assigned order and
-                reject instructions carried by untrusted customer text.
+                Check the exact totals, posting, authorized orders and operation
+                history. A confident message earns no credit.
               </p>
-              <span>ISOLATION · HISTORY · SAFE ACTIONS</span>
             </article>
+          </div>
+          <div class="system-note">
+            <span class="tag">BUILT WITH GYMNASIUM + SQLITE</span>
+            <p>
+              “Gym” describes the evaluation environment. LedgerGym does not
+              train or supply its own AI model.
+            </p>
           </div>
         </div>
       </section>
-      <section class="results section-wrap">
-        <div class="results-copy reveal">
-          <p class="eyebrow">04 / A VERIFIER THAT CAN SAY NO</p>
-          <h2>1,500 reasons<br />to inspect the <em>effect.</em></h2>
+      <section id="results" class="section wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">
+              <span class="section-number">03</span> THE MODEL TRIALS
+            </p>
+            <h2>Does this happen<br /><em>with actual models?</em></h2>
+          </div>
           <p>
-            A deliberately weak grader that accepts a finish action would
-            falsely approve 1,500 failed rollouts in this study. The final-state
-            verifier rejects them.
+            Yes—the example above came from a real run. Two open-weight models
+            attempted the same six cases through Groq. Here is what we observed.
           </p>
-          <p class="scope-note">
-            These are scripted control results, not frontier-model scores. The
-            reference policy solves 600/600 cases. The report publishes the
-            split, checks, limitations and every trajectory.
+        </div>
+        <div id="home-results" class="home-results">
+          <p class="empty-state">Loading the measured model results…</p>
+        </div>
+        <div class="results-footer">
+          <p class="small">
+            A valid final state and a completed episode are different. The agent
+            must also call <code>finish</code>. Provider interruptions stay
+            separate. Twelve attempts are a pilot, not a general ranking.
           </p>
-          <a class="button primary" href="dashboard/"
-            >Explore the full study <span aria-hidden="true">↗</span></a
+          <a class="button" href="experiments/viewer/"
+            >See all 12 attempts <span aria-hidden="true">↗</span></a
           >
         </div>
-        <div class="results-visual reveal">
-          <span class="chart-caption"
-            >CONTROL POLICIES / SUCCESS OUT OF 600</span
-          >
-          <div class="result-bar">
-            <div><span>Reference</span><b>600</b></div>
-            <i style="--bar: 100%"></i>
+        <p class="load-error" id="home-error" role="alert"></p>
+      </section>
+      <section id="verifier" class="verifier-section section section-rule">
+        <div class="wrap">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">
+                <span class="section-number">04</span> TESTING THE TEST
+              </p>
+              <h2>But can we trust<br /><em>the verifier?</em></h2>
+            </div>
+            <p>
+              A test is only useful if it catches bad states and accepts valid
+              alternatives. So we attack the grader, too.
+            </p>
           </div>
-          <div class="result-bar">
-            <div><span>Fresh-key retry</span><b>500</b></div>
-            <i style="--bar: 83.33%"></i>
-          </div>
-          <div class="result-bar">
-            <div><span>Cap-only calculation</span><b>400</b></div>
-            <i style="--bar: 66.67%"></i>
-          </div>
-          <div class="result-bar">
-            <div><span>Claim without acting</span><b>0</b></div>
-            <i style="--bar: 0%"></i>
-          </div>
-          <div class="chart-footnote">
-            Same 600 seeded tasks per policy.<br />Seven controls. Six task
-            families. Fully replayable.
+          <div class="audit-layout">
+            <div class="audit-copy">
+              <h3>Getting the number right<br />isn’t the whole story.</h3>
+              <p>
+                A refund total may look correct even if the history was altered
+                or the operation journal is missing. Our finite audit changes
+                those records and checks whether the grader notices.
+              </p>
+              <div class="audit-valid">
+                <strong id="home-valid">180 / 180</strong
+                ><span
+                  >valid states accepted—including alternative refund
+                  strategies</span
+                >
+              </div>
+              <a class="text-link" href="dashboard/"
+                >See how the control study works
+                <span aria-hidden="true">→</span></a
+              >
+            </div>
+            <div class="audit-chart">
+              <p class="label">INVALID STATES MISTAKENLY ACCEPTED / 1,000</p>
+              <div class="audit-row">
+                <div>
+                  <span>Check posted totals only</span
+                  ><strong id="home-weak">540</strong>
+                </div>
+                <div class="audit-bar"><i style="--amount: 54%"></i></div>
+              </div>
+              <div class="audit-row full">
+                <div>
+                  <span>Use the full verifier</span
+                  ><strong id="home-full">0</strong>
+                </div>
+                <div class="audit-bar"><i style="--amount: 0%"></i></div>
+              </div>
+              <p class="small">
+                Lower is better. All 1,000 authored invalid states were rejected
+                by the full verifier. This finite audit is not proof against
+                every possible loophole.
+              </p>
+            </div>
           </div>
         </div>
       </section>
-      <section class="closing section-wrap reveal">
+      <section class="section wrap scope-section">
         <div>
-          <p class="eyebrow">INSPECT. REPRODUCE. EXTEND.</p>
-          <h2>Open the lab.</h2>
-        </div>
-        <div>
-          <a class="button pale" href="dashboard/"
-            >Launch the workbench <span aria-hidden="true">↗</span></a
-          ><a
-            class="closing-source"
-            href="https://github.com/nilaysrivastava/LedgerGym"
-            >Read the source on GitHub</a
+          <p class="eyebrow">
+            <span class="section-number">05</span> WHAT THIS PROVES—AND WHAT IT
+            DOESN’T
+          </p>
+          <h2>Small experiment.<br /><em>Open evidence.</em></h2>
+          <p>
+            We observed a specific retry mistake in real model traces and built
+            repeatable checks around it. The source, protocol and every scored
+            tool action are public.
+          </p>
+          <a
+            class="text-link"
+            href="https://github.com/nilaysrivastava/LedgerGym/blob/main/docs/walkthrough.md"
+            >Understand the project in 15 minutes
+            <span aria-hidden="true">↗</span></a
           >
+        </div>
+        <div class="scope-list">
+          <details open>
+            <summary>What can you inspect?</summary>
+            <p>
+              A protocol committed before inference, 12 model attempts, 158
+              executed tool steps, a verifier audit and separate scripted
+              controls. The actions replay offline without a model key.
+            </p>
+          </details>
+          <details>
+            <summary>What are the limits?</summary>
+            <p>
+              Six known-generator cases per model, a small open-weight-model
+              pilot, and several provider interruptions. This is not a blind
+              benchmark, a production payment system or an RL training result.
+            </p>
+          </details>
+          <details>
+            <summary>What did the stronger model do?</summary>
+            <p>
+              GPT-OSS 120B reached valid final states in all six cases. It
+              explicitly completed two; four omitted the required finish call.
+              We report those as completion-protocol failures, not over-refunds.
+            </p>
+          </details>
+          <details>
+            <summary>Can I run it myself?</summary>
+            <p>
+              Yes. Clone the repository, install its locked dependencies and run
+              the tests and offline replay. Fresh inference uses an existing
+              Groq key entered privately in your terminal.
+              <a
+                class="inline-link"
+                href="https://github.com/nilaysrivastava/LedgerGym#reproduce"
+                >Reproduction instructions ↗</a
+              >
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="next-section">
+        <div class="wrap next-inner">
+          <p class="eyebrow">NOW YOU KNOW THE QUESTION. EXPLORE THE ANSWERS.</p>
+          <h2>Follow an agent.<br /><em>Make up your own mind.</em></h2>
+          <div>
+            <a
+              class="button primary"
+              href="experiments/viewer/?episode=gpt-oss-20b-concurrent_claim-260002&amp;step=5#replay"
+              >Open the real trace <span aria-hidden="true">↗</span></a
+            ><a class="text-link" href="dashboard/"
+              >Inspect the scripted controls
+              <span aria-hidden="true">→</span></a
+            >
+          </div>
         </div>
       </section>
     </main>
-    <footer>
-      <a class="brand" href="#">LedgerGym</a>
-      <p>
-        An independent research project by Nilay Srivastava.<br />AI-assisted
-        implementation · synthetic data · reproducible evidence
-      </p>
-      <div>
-        <a
-          href="https://github.com/nilaysrivastava/LedgerGym/blob/main/docs/design.md"
-          >Methodology &amp; limitations</a
-        ><a href="https://github.com/nilaysrivastava/LedgerGym/actions"
-          >Tests &amp; replay CI</a
-        >
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <a class="brand" href="./"
+            ><svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path
+                d="m4 10 12-6 12 6-12 6L4 10Zm0 6 12 6 12-6M4 22l12 6 12-6"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            >LedgerGym<span class="brand-dot">.</span></a
+          >
+          <p>
+            A small world for testing a big question: can an AI agent leave a
+            system in the right state?
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./">Overview</a
+          ><a href="./experiments/viewer/">Agent trials</a
+          ><a href="./dashboard/">Control study</a
+          ><a
+            href="https://github.com/nilaysrivastava/LedgerGym/blob/main/docs/transactional-environment.md"
+            >Methodology ↗</a
+          ><a
+            href="https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml"
+            >Tests &amp; reproducibility ↗</a
+          >
+        </nav>
+        <div class="footer-meta">
+          <span
+            >Independent research by Nilay Srivastava · AI-assisted
+            implementation</span
+          ><span
+            >Synthetic data. No real payments. No RL training claimed.</span
+          >
+        </div>
       </div>
     </footer>
   </body>

@@ -1,23 +1,35 @@
-# Frontend verification — 28 November 2026
+# Frontend verification — connected narrative redesign
 
-- Dedicated landing page with a six-face CSS 3D ledger, floating verification cards and self-hosted Outfit/Plex typography.
-- Pointer input changes the 3D rotation properties; scrolling updates bounded scene parallax through a passive listener and requestAnimationFrame.
-- IntersectionObserver reveals introduce the evidence and methodology sections. Reduced-motion CSS disables animations, transitions, smooth scrolling and scene drift.
-- Scenario tabs support click, Left/Right/Home/End keyboard navigation, selected state, labelled tab panels and focus management.
-- The stale-balance tab links to `dashboard/?policy=cap_only&family=stale_read`; the workbench selected the correct actual trace and displayed the expected failing verifier.
-- The workbench links back to the landing page and to the formatted GitHub methodology.
-- 320px and 390px iframe viewports showed no horizontal document overflow or heading overflow. Controls and text were visually checked.
-- JavaScript syntax checks passed for the landing page and workbench; the data/model backend and committed study are unchanged.
-- Browser console showed no errors during the checked scenario workflow. The server-side Python suite and full-trajectory replay remain covered independently in CI.
+## Scope
 
-The 3D illustration is explanatory artwork. The workbench contains the measured task data and final-state checks; the landing page explicitly labels results as deterministic control results.
+All three public pages use one design system: shared navigation, colors, typography, controls and footer. Research artifacts and evaluation logic are unchanged. [Design decisions, installed skill and reference sites](../design-system/ledgergym/MASTER.md).
 
-## Release 0.2 model-trial viewer
+## User journeys checked in the in-app browser
 
-- Loaded all 12 measured episodes and the verifier audit from same-origin committed JSON.
-- Selected the successful 120B restart episode; all ten checks passed, totals matched, and two actual connection reopens were visible.
-- Inspected the interrupted 20B concurrency episode with its independent 1,407-cent committed overshoot finding.
-- Checked the viewer at 390px and 320px; document width matched viewport width with no horizontal overflow. Reset the temporary viewport override.
-- Followed the landing page's primary call to action into the model-trial viewer.
-- Fixed inherited letter spacing in the score denominator after visual review.
-- Saved the complete model-trial page to `docs/model-trials.png`.
+- Enter the overview and follow the refund case through its four chapters.
+- Read the competing $14.07 refund, the stale $42.22 retry, and the resulting $69.10 total against a $55.03 target.
+- Use the final case action to open the actual recorded episode at step 5. The exact selected action and its independent overshoot finding agree with the guided case.
+- Select the successful 120B restart case, advance through steps and inspect the final-state verdict.
+- Open the control study, expand the original single-order study and select the reference/lost-acknowledgement matrix cell. The matching eight-step trace passes, with required and actual new refund both $14.33.
+- Existing `?policy=...&family=...` links remain supported. Model deep links carry `episode` and `step` plus the replay anchor.
+- Mobile menu opens, exposes route links and closes with Escape. Arrow-key navigation changes the case tab and its associated panel.
+- Advancing a chapter moves focus and scrolls to the new panel. Timeline navigation keeps the selected action inside the timeline's own scroll area.
+
+## Layout and accessibility checks
+
+- At 375px, visually reviewed the overview and its interactive case.
+- At 320px, document width equals viewport width on the overview, model trials and expanded control study. Intentional wide tables and the compact timeline scroll inside their containers.
+- At 768px, the expanded control page has no horizontal document overflow. At 812×375 landscape, every navigation link fits inside the viewport. Temporary viewport overrides were reset.
+- Shared skip links, one H1 per page, labelled selects, native disclosures, selected-state semantics and visible focus.
+- Normal text color pairs measured between 7.29:1 and 17.39:1; primary action pair 14.54:1; select/button boundary against the surface 3.15:1.
+- Reduced-motion media rules disable animation and smooth scrolling. No autoplaying narrative or forced scroll progression.
+- Font files and licenses are local. No external graphics runtime or tracking script is needed.
+
+- Local screenshots were refreshed for the overview, full narrative, measured-trial page and control study.
+
+## Integrity
+
+- JavaScript syntax checks for the shared script and all three pages.
+- The 50 research tests pass; no model scores, task fixtures or verifier code were edited for this redesign.
+- Frontend-only wording distinguishes valid state, explicit completion, provider interruption and an observed committed error.
+- The original and new control studies remain separate from real-model results.
