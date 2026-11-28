@@ -34,3 +34,4 @@ jobs:
           cmp artifacts/manifest.json /tmp/ledgergym-replay/manifest.json
           cmp artifacts/trajectories.jsonl /tmp/ledgergym-replay/trajectories.jsonl
       - run: node --check dashboard/app.js
+      - run: node --check landing.js

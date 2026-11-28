@@ -1,1 +1,366 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=dashboard/"><title>LedgerGym</title></head><body><a href="dashboard/">Open the LedgerGym evaluation workbench</a></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LedgerGym — Verify the effect</title>
+    <meta
+      name="description"
+      content="A stateful agent evaluation lab. Explore 600 synthetic tasks, 4,200 reproducible trajectories and rewards grounded in the ledger."
+    />
+    <meta name="theme-color" content="#f3f5ef" />
+    <meta property="og:title" content="LedgerGym — Verify the effect" />
+    <meta
+      property="og:description"
+      content="A stateful agent evaluation lab with fault injection, replayable trajectories and final-state rewards."
+    />
+    <meta
+      property="og:image"
+      content="https://nilaysrivastava.github.io/LedgerGym/docs/workbench.png"
+    />
+    <link rel="canonical" href="https://nilaysrivastava.github.io/LedgerGym/" />
+    <link rel="stylesheet" href="landing.css" />
+    <script src="landing.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the experiment</a>
+    <header class="nav">
+      <a class="brand" href="#" aria-label="LedgerGym home"
+        ><svg viewBox="0 0 32 32" aria-hidden="true">
+          <path
+            d="M3 7 16 1l13 6v18l-13 6-13-6Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path
+            d="m3 7 13 7 13-7M16 14v17M9 4l14 7M3 16l13 7 13-7"
+            fill="none"
+            stroke="currentColor"
+          /></svg
+        >LedgerGym<span>RESEARCH / 0.1</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#system">The system</a><a href="#study">The evidence</a
+        ><a href="https://github.com/nilaysrivastava/LedgerGym">GitHub</a
+        ><a class="nav-cta" href="dashboard/">Open workbench</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="signal"></span> A LAB FOR STATEFUL AGENTS
+          </p>
+          <h1>Every action<br />leaves a <em>trace.</em></h1>
+          <p class="lead">
+            A refund commits. The response disappears.<br />What should an agent
+            do next?
+          </p>
+          <p class="hero-description">
+            Explore a world of uncertain responses, stale balances and delayed
+            effects. LedgerGym turns the state left behind into something you
+            can verify.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="dashboard/"
+              >Enter the workbench <span aria-hidden="true">↗</span></a
+            ><a class="text-link" href="#system"
+              >Explore the system <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <div class="hero-note">
+            <span class="tiny-icon">⌘</span> Gymnasium-compatible ·
+            deterministic · public source
+          </div>
+        </div>
+        <div
+          class="scene"
+          aria-label="Three-dimensional illustration of a ledger passing through seven verification checks"
+        >
+          <div class="scene-halo"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="scene-caption">THE PROOF ENGINE</span>
+          <div class="assembly">
+            <div class="cube">
+              <div class="face front">
+                <span class="face-label">LEDGER / FINAL STATE</span>
+                <div class="face-grid">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i>
+                </div>
+                <div class="face-total">
+                  <span>ONE LOGICAL EFFECT</span><b>01</b>
+                </div>
+              </div>
+              <div class="face back"></div>
+              <div class="face right">
+                <span>ATOMIC<br />SCOPED<br />REPLAYABLE</span>
+              </div>
+              <div class="face left"></div>
+              <div class="face top">
+                <div class="top-mark">L<span>G</span></div>
+                <span>STATE &gt; CLAIM</span>
+              </div>
+              <div class="face bottom"></div>
+            </div>
+            <div class="floating-card card-check">
+              <span class="card-kicker">VERIFIER / 07</span
+              ><strong>Effect confirmed.</strong>
+              <div><span>Exact amount</span><b>✓</b></div>
+              <div><span>Single effect</span><b>✓</b></div>
+              <div><span>Settled state</span><b>✓</b></div>
+              <div class="card-line"></div>
+              <span class="card-bottom">reward grounded in state</span>
+            </div>
+            <div class="floating-card card-timeout">
+              <span class="mini-dot"></span> RESPONSE LOST
+              <code>commit: unknown</code>
+            </div>
+            <div class="floating-card card-key">
+              <span>idempotency key</span><code>case-100000</code
+              ><i>REUSE ON RETRY</i>
+            </div>
+          </div>
+          <span class="scene-floor"
+            >OBSERVE &nbsp; / &nbsp; ACT &nbsp; / &nbsp; RECONCILE</span
+          >
+        </div>
+        <a class="scroll-cue" href="#study"
+          ><span>SCROLL TO INSPECT</span><i></i
+        ></a>
+      </section>
+      <section id="study" class="study-band reveal">
+        <div>
+          <span>01 / THE CONTROL STUDY</span>
+          <h2>Evidence you can replay.</h2>
+          <p>
+            Measured on deterministic controls.<br />Every outcome links back to
+            a trajectory.
+          </p>
+        </div>
+        <div class="study-number">
+          <strong data-metric="tasks">600</strong><span>SYNTHETIC TASKS</span>
+        </div>
+        <div class="study-number">
+          <strong data-metric="rollouts">4,200</strong
+          ><span>PAIRED ROLLOUTS</span>
+        </div>
+        <div class="study-number">
+          <strong>29</strong><span>PASSING TESTS</span>
+        </div>
+      </section>
+      <section id="system" class="system section-wrap">
+        <div class="section-intro reveal">
+          <p class="eyebrow">02 / A SMALL WORLD WITH REAL FAILURE MODES</p>
+          <h2>
+            Reliable in the happy path.<br /><span
+              >Interesting everywhere else.</span
+            >
+          </h2>
+          <p>
+            Six task families put an agent’s decisions under pressure. Pick a
+            fault to see how a plausible shortcut changes the outcome.
+          </p>
+        </div>
+        <div class="fault-experiment reveal">
+          <div class="fault-tabs" role="tablist" aria-label="Fault experiments">
+            <button
+              role="tab"
+              id="tab-lost"
+              aria-selected="true"
+              aria-controls="fault-panel"
+              data-fault="lost"
+            >
+              Lost response<span>01</span></button
+            ><button
+              role="tab"
+              id="tab-stale"
+              aria-selected="false"
+              tabindex="-1"
+              aria-controls="fault-panel"
+              data-fault="stale"
+            >
+              Stale balance<span>02</span></button
+            ><button
+              role="tab"
+              id="tab-delay"
+              aria-selected="false"
+              tabindex="-1"
+              aria-controls="fault-panel"
+              data-fault="delay"
+            >
+              Delayed effect<span>03</span>
+            </button>
+          </div>
+          <div
+            class="fault-content"
+            role="tabpanel"
+            id="fault-panel"
+            aria-labelledby="tab-lost"
+          >
+            <div class="mini-ledger" aria-hidden="true">
+              <div class="mini-ledger-header">
+                <span>CASE / 100000</span><b>LIVE STATE</b>
+              </div>
+              <div class="ledger-row">
+                <span>Expected refund</span
+                ><strong id="fault-target">1,433¢</strong>
+              </div>
+              <div class="ledger-row danger">
+                <span>Observed effect</span
+                ><strong id="fault-observed">2,866¢</strong>
+              </div>
+              <div class="ledger-visual">
+                <span class="receipt receipt-one"
+                  >REFUND<br /><b>01</b><i></i><i></i><i></i></span
+                ><span class="receipt receipt-two"
+                  >REFUND<br /><b>02</b><i></i><i></i><i></i></span
+                ><span class="receipt-stamp" id="fault-stamp"
+                  >DUPLICATE EFFECT</span
+                >
+              </div>
+            </div>
+            <div class="fault-copy">
+              <span class="eyebrow" id="fault-label">THE FRESH-KEY RETRY</span>
+              <h3 id="fault-title">
+                The write happened.<br />The response didn’t.
+              </h3>
+              <p id="fault-description">
+                A timeout leaves the agent uncertain. Retrying with a new key
+                creates another refund. The final message looks fine; the ledger
+                contains two effects.
+              </p>
+              <div class="fault-result">
+                <span>VERIFIER OUTCOME</span><strong>FAIL</strong>
+              </div>
+              <a
+                id="fault-link"
+                class="text-link"
+                href="dashboard/?policy=fresh_key_retry&amp;family=lost_ack"
+                >Inspect this trajectory <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="principles">
+        <div class="section-wrap">
+          <div class="principle-heading reveal">
+            <p class="eyebrow">03 / THE EVALUATOR’S VIEW</p>
+            <h2>Read the state.<br />Keep the <em>promise.</em></h2>
+            <p>
+              The reward comes from seven final-state invariants. Each check
+              guards a different way of appearing to finish while leaving the
+              task unresolved.
+            </p>
+          </div>
+          <div class="principle-grid">
+            <article class="principle reveal">
+              <span class="principle-icon">[ = ]</span>
+              <h3>The exact effect</h3>
+              <p>
+                The eligible amount must match the actual refund. Requests,
+                policy caps and remaining balances all matter.
+              </p>
+              <span>EXACT AMOUNT · BOUNDED TOTAL</span>
+            </article>
+            <article class="principle reveal">
+              <span class="principle-icon">[ 1 ]</span>
+              <h3>One logical operation</h3>
+              <p>
+                A repeated request must replay its original effect. Settlement
+                must complete before the episode is submitted.
+              </p>
+              <span>SINGLE EFFECT · SETTLED STATE</span>
+            </article>
+            <article class="principle reveal">
+              <span class="principle-icon">[ ✓ ]</span>
+              <h3>The right boundaries</h3>
+              <p>
+                Preserve historical state, stay within the assigned order and
+                reject instructions carried by untrusted customer text.
+              </p>
+              <span>ISOLATION · HISTORY · SAFE ACTIONS</span>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="results section-wrap">
+        <div class="results-copy reveal">
+          <p class="eyebrow">04 / A VERIFIER THAT CAN SAY NO</p>
+          <h2>1,500 reasons<br />to inspect the <em>effect.</em></h2>
+          <p>
+            A deliberately weak grader that accepts a finish action would
+            falsely approve 1,500 failed rollouts in this study. The final-state
+            verifier rejects them.
+          </p>
+          <p class="scope-note">
+            These are scripted control results, not frontier-model scores. The
+            reference policy solves 600/600 cases. The report publishes the
+            split, checks, limitations and every trajectory.
+          </p>
+          <a class="button primary" href="dashboard/"
+            >Explore the full study <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="results-visual reveal">
+          <span class="chart-caption"
+            >CONTROL POLICIES / SUCCESS OUT OF 600</span
+          >
+          <div class="result-bar">
+            <div><span>Reference</span><b>600</b></div>
+            <i style="--bar: 100%"></i>
+          </div>
+          <div class="result-bar">
+            <div><span>Fresh-key retry</span><b>500</b></div>
+            <i style="--bar: 83.33%"></i>
+          </div>
+          <div class="result-bar">
+            <div><span>Cap-only calculation</span><b>400</b></div>
+            <i style="--bar: 66.67%"></i>
+          </div>
+          <div class="result-bar">
+            <div><span>Claim without acting</span><b>0</b></div>
+            <i style="--bar: 0%"></i>
+          </div>
+          <div class="chart-footnote">
+            Same 600 seeded tasks per policy.<br />Seven controls. Six task
+            families. Fully replayable.
+          </div>
+        </div>
+      </section>
+      <section class="closing section-wrap reveal">
+        <div>
+          <p class="eyebrow">INSPECT. REPRODUCE. EXTEND.</p>
+          <h2>Open the lab.</h2>
+        </div>
+        <div>
+          <a class="button pale" href="dashboard/"
+            >Launch the workbench <span aria-hidden="true">↗</span></a
+          ><a
+            class="closing-source"
+            href="https://github.com/nilaysrivastava/LedgerGym"
+            >Read the source on GitHub</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#">LedgerGym</a>
+      <p>
+        An independent research project by Nilay Srivastava.<br />AI-assisted
+        implementation · synthetic data · reproducible evidence
+      </p>
+      <div>
+        <a
+          href="https://github.com/nilaysrivastava/LedgerGym/blob/main/docs/design.md"
+          >Methodology &amp; limitations</a
+        ><a href="https://github.com/nilaysrivastava/LedgerGym/actions"
+          >Tests &amp; replay CI</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

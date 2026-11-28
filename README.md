@@ -2,7 +2,7 @@
 
 [![Verify LedgerGym](https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml/badge.svg)](https://github.com/nilaysrivastava/LedgerGym/actions/workflows/ci.yml)
 
-[**Live workbench**](https://nilaysrivastava.github.io/LedgerGym/) · [Measured results](artifacts/report.json) · [Architecture](docs/design.md) · [15-minute walkthrough](docs/walkthrough.md)
+[**Project website**](https://nilaysrivastava.github.io/LedgerGym/) · [**Evaluation workbench**](https://nilaysrivastava.github.io/LedgerGym/dashboard/) · [Measured results](artifacts/report.json) · [Architecture](docs/design.md) · [15-minute walkthrough](docs/walkthrough.md)
 
 **A refund can commit even when its response disappears. Can an agent recover without doing it twice?**
 
@@ -10,7 +10,9 @@ LedgerGym is a Gymnasium-compatible environment and evaluation workbench for sta
 
 An independent research project by **Nilay Srivastava**, developed with AI-assisted implementation. Release 0.1 includes a deterministic control study with **600 tasks, 4,200 rollouts and 29 passing tests**. The source, fixtures, traces and evaluation protocol are available for inspection and replay.
 
-![LedgerGym workbench](docs/workbench.png)
+![LedgerGym website](docs/landing.png)
+
+[Inspect the workbench](docs/workbench.png)
 
 ## Reproduce
 
@@ -27,6 +29,10 @@ python -m http.server 3353 --bind 127.0.0.1
 ```
 
 Open http://127.0.0.1:3353/dashboard/ for the policy/fault heatmap, actual tool traces and verifier checks. The local server is for reviewing this checkout, not a production deployment.
+
+## Website and workbench
+
+The static website introduces the environment through a six-face CSS 3D ledger, floating verification cards, pointer depth, scroll parallax and accessible scenario tabs. Each scenario links to the matching policy/fault trace in the workbench. Motion respects `prefers-reduced-motion`; layouts are checked at 320px and 390px. Fonts are self-hosted and no graphics framework is required.
 
 ## Architecture
 
@@ -118,4 +124,4 @@ with gym.make('LedgerGym-Refund-v0', family='lost_ack') as env:
 - [Gymnasium custom environments](https://gymnasium.farama.org/introduction/create_custom_env/)
 - [SQLite transaction control](https://docs.python.org/3/library/sqlite3.html#transaction-control)
 
-Dashboard fonts: IBM Plex Sans and IBM Plex Mono, SIL Open Font License, bundled alongside the assets. All task records are synthetic; no employer or customer data are used.
+Website fonts: Outfit, IBM Plex Sans and IBM Plex Mono, SIL Open Font License, bundled alongside the assets. All task records are synthetic; no employer or customer data are used.
